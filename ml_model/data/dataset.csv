@@ -1,0 +1,851 @@
+electricity,acHours,fanHours,fridgeHours,renewable,travelMode,distance,fuel,travelDays,carpool,diet,dairy,packaged,localFood,eatingOut,waste,foodWaste,recycle,compost,plastic,shopping,fashion,orders,gadgets,water,carbon
+152,4,6,24,yes,car,10.0,hybrid,4,no,non-veg,high,low,high,4,medium,high,yes,no,medium,medium,medium,0,high,185,281.73
+229,12,13,24,yes,car,30.8,none,1,yes,non-veg,medium,low,medium,3,low,low,yes,yes,high,medium,high,1,low,168,312.03
+142,4,15,24,no,cycling,37.1,petrol,5,no,veg,medium,low,medium,6,medium,low,no,no,high,medium,medium,10,low,206,462.6
+64,5,11,24,no,car,36.9,diesel,2,no,non-veg,high,low,low,2,medium,low,no,yes,medium,high,medium,0,low,125,345.39
+156,2,15,24,yes,bike,26.1,petrol,1,yes,veg,medium,medium,medium,4,high,high,yes,yes,medium,low,high,4,low,200,217.6
+121,7,3,24,no,car,3.4,hybrid,5,no,veg,low,low,medium,7,high,medium,yes,no,medium,medium,medium,6,low,228,292.58
+238,12,13,24,no,motorbike,18.6,petrol,4,no,non-veg,low,medium,medium,6,high,high,no,no,high,medium,medium,2,low,178,550.98
+70,0,7,24,yes,car,46.0,petrol,0,no,non-veg,high,low,high,1,low,medium,no,yes,low,low,low,7,medium,245,200.11
+152,5,12,24,no,car,29.2,hybrid,6,no,non-veg,medium,high,low,6,low,high,yes,no,medium,medium,low,4,low,148,470.29
+171,3,2,24,no,motorbike,26.9,petrol,6,no,veg,medium,high,low,0,medium,low,no,yes,medium,high,medium,4,low,142,435.67
+260,0,4,24,no,car,13.4,diesel,1,no,non-veg,medium,medium,high,0,low,low,yes,yes,medium,low,high,4,low,129,331.7
+264,6,6,24,yes,car,18.4,diesel,4,yes,veg,low,medium,high,4,low,medium,yes,no,medium,low,medium,7,high,91,340.3
+124,8,5,24,no,car,44.8,petrol,6,yes,veg,medium,medium,low,2,medium,medium,yes,no,medium,low,low,1,low,148,449.52
+252,12,4,24,no,car,33.3,petrol,6,no,veg,low,medium,medium,3,low,medium,yes,no,low,high,medium,1,medium,152,489.59
+137,3,11,24,no,car,39.4,diesel,3,no,non-veg,medium,high,low,1,medium,high,yes,no,medium,high,medium,7,medium,123,431.0
+166,3,14,24,no,car,22.7,petrol,2,no,non-veg,medium,medium,low,4,medium,low,no,no,medium,medium,medium,8,medium,131,412.51
+149,5,6,24,no,public transport,31.5,diesel,1,yes,non-veg,medium,high,medium,7,medium,medium,yes,no,high,medium,high,10,low,88,379.62
+153,11,12,24,no,motorbike,12.4,hybrid,0,yes,veg,high,high,low,1,medium,high,no,yes,low,high,high,9,low,272,352.62
+201,2,9,24,no,motorbike,35.3,hybrid,6,no,veg,high,medium,high,0,medium,low,yes,yes,high,high,low,9,medium,197,452.6
+180,12,12,24,no,car,21.4,petrol,3,no,veg,high,medium,medium,5,low,high,yes,no,medium,high,high,1,low,89,374.72
+199,11,5,24,yes,cycling,22.1,petrol,4,no,veg,low,low,low,5,low,high,no,no,low,high,medium,3,low,125,376.88
+102,5,2,24,no,bike,32.5,petrol,6,no,veg,low,low,low,3,medium,low,no,no,high,medium,high,7,low,182,492.36
+51,6,12,24,no,car,46.8,petrol,7,no,non-veg,medium,medium,high,1,high,low,no,no,low,medium,low,1,high,265,565.24
+137,10,8,24,no,motorbike,3.2,diesel,2,yes,veg,high,low,low,4,high,medium,no,no,high,high,medium,3,medium,116,355.98
+285,9,9,24,yes,car,41.2,EV,0,no,veg,high,high,medium,3,medium,high,yes,yes,high,high,low,9,medium,131,323.82
+207,9,4,24,no,car,14.6,petrol,4,no,veg,high,low,medium,6,low,medium,yes,no,low,low,medium,0,medium,178,339.85
+87,2,7,24,no,motorbike,22.2,petrol,4,no,veg,medium,medium,medium,6,medium,medium,no,no,low,low,low,1,high,160,318.2
+179,6,3,24,no,walking,1.1,petrol,1,no,veg,medium,medium,medium,7,medium,high,no,no,medium,high,low,6,medium,92,331.2
+241,2,8,24,yes,bike,15.1,EV,6,yes,non-veg,medium,medium,low,2,medium,low,no,yes,medium,low,low,0,medium,213,376.35
+237,12,9,24,no,public transport,25.1,petrol,1,yes,non-veg,low,medium,low,5,medium,high,no,no,medium,high,low,0,high,265,440.29
+70,12,7,24,no,cycling,2.8,diesel,0,no,non-veg,low,high,low,4,medium,high,no,no,medium,medium,low,1,medium,180,340.4
+210,1,7,24,yes,car,24.6,petrol,7,no,veg,high,medium,medium,1,medium,medium,yes,no,medium,low,medium,3,low,207,396.98
+253,11,6,24,no,car,46.4,hybrid,6,yes,veg,low,medium,medium,3,high,high,no,no,low,low,low,6,low,127,617.28
+107,9,9,24,no,bike,5.3,hybrid,5,yes,veg,low,low,low,4,low,high,no,no,high,low,medium,3,medium,239,296.75
+71,3,2,24,no,bike,38.2,petrol,6,yes,non-veg,low,medium,low,3,high,low,no,no,high,low,low,4,high,90,442.24
+285,11,11,24,no,bike,20.5,petrol,7,no,non-veg,high,high,medium,3,low,medium,yes,no,medium,medium,high,3,medium,160,556.69
+138,7,5,24,no,walking,32.8,diesel,5,yes,veg,medium,medium,medium,3,low,medium,yes,yes,high,high,high,3,medium,84,401.52
+98,12,5,24,no,public transport,13.0,petrol,4,no,veg,medium,high,high,1,high,low,yes,no,low,high,low,8,medium,85,287.96
+268,8,4,24,no,motorbike,8.0,EV,1,no,veg,high,medium,medium,4,high,high,yes,no,low,medium,medium,5,medium,281,344.96
+108,6,4,24,no,car,8.0,hybrid,2,no,non-veg,medium,low,medium,0,low,low,no,no,medium,medium,low,2,medium,196,279.86
+219,0,5,24,no,public transport,3.5,EV,6,yes,non-veg,medium,low,medium,0,medium,medium,yes,yes,medium,medium,high,5,low,228,312.13
+269,2,12,24,no,cycling,9.3,hybrid,2,no,veg,low,medium,high,1,low,medium,yes,no,medium,medium,medium,6,high,121,342.27
+237,12,2,24,no,public transport,33.2,petrol,6,yes,veg,low,medium,high,6,medium,low,yes,yes,high,medium,low,6,medium,160,508.94
+257,11,15,24,no,car,44.1,petrol,4,no,veg,high,high,medium,1,high,high,no,yes,high,low,medium,7,medium,234,573.9
+64,8,12,24,no,motorbike,40.7,EV,1,no,veg,high,low,low,5,high,high,no,no,medium,low,low,3,low,82,221.14
+239,11,14,24,no,car,34.3,petrol,0,no,veg,medium,medium,low,3,medium,medium,yes,yes,high,low,medium,0,low,139,349.42
+239,0,12,24,no,car,5.5,EV,0,no,veg,medium,medium,medium,4,medium,low,yes,yes,low,low,medium,5,medium,300,317.53
+224,8,3,24,yes,car,14.5,petrol,0,no,non-veg,medium,medium,high,4,medium,low,yes,no,low,high,medium,7,medium,273,383.83
+239,7,10,24,no,motorbike,15.5,petrol,6,no,non-veg,low,low,medium,2,medium,medium,no,yes,high,low,medium,4,medium,172,450.84
+100,0,11,24,yes,public transport,12.5,none,6,no,veg,low,low,low,2,high,low,yes,no,medium,high,low,2,low,128,235.25
+157,5,3,24,no,car,25.8,petrol,2,no,non-veg,low,low,high,7,high,medium,no,yes,medium,high,low,3,medium,113,388.06
+104,4,6,24,no,bike,26.8,none,1,no,veg,low,low,high,0,medium,high,yes,no,medium,high,low,7,high,116,212.11
+293,5,10,24,no,bike,17.8,none,7,no,veg,high,low,low,2,medium,medium,yes,no,medium,high,high,5,low,121,408.33
+113,9,10,24,no,bike,17.7,hybrid,6,no,veg,low,low,medium,2,low,high,no,no,low,low,low,4,medium,272,365.44
+298,11,9,24,no,car,41.4,EV,1,no,veg,low,medium,medium,0,low,medium,yes,yes,medium,medium,medium,8,medium,267,387.63
+180,12,2,24,no,bike,39.5,diesel,2,no,veg,medium,medium,high,5,high,medium,no,yes,low,low,medium,9,medium,297,466.83
+278,12,2,24,yes,public transport,15.4,hybrid,6,no,veg,high,high,high,6,medium,high,yes,yes,low,high,low,2,medium,80,394.69
+100,12,10,24,no,car,45.7,petrol,0,no,veg,low,low,medium,0,medium,medium,no,no,medium,high,medium,6,medium,266,348.88
+184,4,14,24,yes,car,47.6,diesel,0,no,non-veg,low,medium,medium,6,medium,high,no,no,low,high,medium,8,high,211,364.08
+70,5,12,24,yes,bike,16.3,diesel,4,yes,veg,medium,medium,high,7,high,low,no,yes,high,medium,medium,10,low,182,325.57
+122,4,9,24,no,cycling,17.7,diesel,5,no,veg,high,low,medium,2,low,low,yes,yes,low,high,medium,10,medium,221,350.17
+216,10,11,24,no,public transport,25.3,diesel,3,no,veg,medium,high,medium,4,high,high,yes,yes,low,low,medium,3,low,189,408.4
+67,11,10,24,no,public transport,47.1,petrol,7,no,non-veg,high,low,high,2,high,medium,yes,no,medium,low,medium,9,low,225,582.53
+181,4,8,24,no,bike,43.8,diesel,5,no,veg,high,high,low,3,high,high,no,no,medium,high,medium,9,low,113,532.27
+138,3,4,24,no,motorbike,5.1,hybrid,6,no,non-veg,high,high,medium,7,medium,high,no,no,low,medium,medium,2,low,80,330.01
+109,2,4,24,no,car,19.6,petrol,1,yes,veg,medium,medium,high,6,low,low,yes,no,low,high,low,0,high,132,244.9
+63,2,3,24,no,motorbike,27.7,none,6,no,veg,medium,medium,high,6,medium,medium,yes,no,high,low,medium,8,high,101,354.68
+291,3,6,24,no,walking,25.2,EV,1,yes,veg,low,medium,medium,3,medium,medium,yes,yes,medium,high,low,0,low,287,313.59
+299,8,13,24,yes,motorbike,9.7,hybrid,1,yes,veg,high,medium,low,3,low,medium,yes,yes,medium,medium,low,1,medium,268,312.46
+58,1,13,24,no,walking,42.9,diesel,5,no,veg,medium,medium,medium,5,medium,high,yes,no,medium,high,medium,8,medium,229,426.37
+139,8,4,24,no,public transport,33.8,hybrid,3,no,veg,low,low,low,1,medium,low,yes,no,low,high,high,4,high,257,370.91
+102,0,15,24,no,car,41.9,petrol,4,no,veg,medium,low,low,3,high,medium,no,no,medium,high,high,3,medium,95,386.93
+179,0,7,24,no,walking,42.9,hybrid,5,no,veg,low,medium,high,6,low,high,no,no,medium,low,low,8,low,235,458.93
+133,4,3,24,no,car,37.4,petrol,3,yes,veg,medium,medium,low,4,medium,low,no,no,high,high,medium,8,medium,299,420.71
+141,5,13,24,no,motorbike,22.0,hybrid,0,no,non-veg,medium,high,medium,6,high,high,yes,no,low,low,medium,1,medium,198,303.98
+160,5,4,24,no,car,30.5,none,0,no,veg,medium,low,medium,6,high,medium,no,no,high,low,low,2,medium,165,297.34
+237,2,6,24,no,car,8.0,petrol,1,no,non-veg,high,high,high,5,high,high,no,no,low,medium,high,2,high,277,427.86
+248,6,13,24,no,bike,33.7,petrol,2,no,non-veg,low,low,medium,1,high,medium,yes,yes,low,high,high,4,high,296,464.43
+221,8,12,24,no,car,9.0,hybrid,6,no,veg,medium,medium,low,1,high,low,no,no,low,medium,high,2,medium,121,359.93
+57,10,12,24,yes,bike,34.7,petrol,6,no,veg,medium,medium,low,3,medium,medium,yes,no,low,high,low,9,medium,273,453.24
+224,11,2,24,yes,motorbike,11.5,hybrid,1,yes,veg,medium,medium,medium,7,medium,low,yes,no,high,high,low,5,high,150,336.36
+84,9,14,24,yes,car,5.9,petrol,2,no,non-veg,high,low,medium,2,low,high,yes,no,medium,low,high,1,low,196,268.54
+255,7,2,24,no,car,8.3,petrol,7,no,non-veg,medium,medium,medium,6,low,low,yes,no,low,high,medium,5,low,288,468.58
+130,5,11,24,no,motorbike,0.1,none,3,yes,non-veg,medium,high,medium,0,low,high,no,yes,high,low,high,5,low,242,281.84
+213,11,10,24,yes,car,35.9,EV,7,yes,non-veg,low,medium,low,2,low,medium,yes,no,high,high,low,1,high,99,519.3
+99,7,8,24,no,public transport,36.6,hybrid,7,no,non-veg,high,medium,medium,2,low,medium,yes,yes,high,medium,medium,5,medium,187,491.77
+153,11,2,24,yes,public transport,25.7,petrol,0,no,veg,medium,high,medium,1,low,low,yes,no,high,medium,medium,5,low,209,348.36
+181,4,13,24,no,public transport,8.1,EV,7,yes,veg,high,high,low,1,low,medium,no,no,low,medium,low,5,high,86,318.95
+51,7,15,24,no,public transport,4.2,diesel,6,no,non-veg,low,medium,low,5,high,medium,yes,yes,high,low,medium,4,medium,256,345.45
+183,9,9,24,yes,bike,1.0,diesel,5,no,veg,low,low,low,5,low,low,no,yes,medium,medium,medium,6,high,290,367.7
+103,11,4,24,no,public transport,8.3,EV,2,no,veg,medium,high,low,1,high,high,no,no,high,low,low,4,low,283,339.32
+155,3,9,24,yes,car,44.5,diesel,3,no,non-veg,high,medium,medium,4,low,medium,yes,no,high,low,low,10,medium,88,396.63
+53,9,6,24,yes,car,12.1,diesel,0,no,veg,medium,low,low,4,high,medium,yes,yes,medium,low,medium,0,medium,106,199.51
+103,7,2,24,no,public transport,17.7,petrol,7,no,non-veg,high,low,low,0,high,medium,no,no,high,medium,medium,8,medium,285,487.02
+270,9,8,24,no,bike,5.3,hybrid,5,no,non-veg,medium,high,low,1,medium,low,yes,no,low,high,high,2,medium,209,459.82
+240,11,6,24,no,public transport,11.1,petrol,2,no,veg,medium,low,high,3,medium,high,yes,yes,medium,medium,medium,1,high,164,319.35
+195,1,7,24,no,public transport,26.0,EV,1,no,non-veg,low,high,high,5,low,medium,no,no,low,high,low,9,low,275,339.0
+267,11,7,24,no,walking,30.4,petrol,1,yes,veg,high,low,low,1,high,low,yes,no,high,medium,high,5,high,139,446.29
+93,11,9,24,no,walking,12.3,diesel,1,no,veg,low,high,medium,4,high,medium,yes,no,low,medium,high,7,low,292,336.09
+211,4,10,24,yes,bike,2.9,EV,6,no,veg,high,medium,low,1,high,medium,yes,no,medium,medium,low,1,low,191,234.56
+251,8,3,24,no,car,19.6,petrol,3,no,veg,high,medium,medium,4,medium,medium,yes,yes,medium,medium,high,3,low,165,362.6
+239,3,10,24,yes,motorbike,11.7,petrol,1,no,veg,high,high,low,1,medium,medium,no,yes,high,medium,low,1,low,256,369.0
+277,10,13,24,yes,bike,11.0,petrol,6,yes,veg,medium,medium,medium,6,high,low,no,yes,medium,low,low,8,low,209,467.35
+63,5,12,24,no,motorbike,48.0,diesel,4,no,veg,medium,medium,medium,3,low,low,no,no,high,high,low,9,high,224,430.3
+144,0,11,24,yes,public transport,30.8,hybrid,6,no,veg,high,low,high,7,medium,high,no,no,high,high,low,1,medium,162,371.56
+97,8,10,24,no,public transport,27.8,petrol,0,no,non-veg,low,low,low,0,low,low,yes,no,medium,low,high,9,medium,183,301.9
+64,0,14,24,no,bike,20.8,EV,6,no,non-veg,medium,low,high,6,high,high,yes,no,medium,high,high,1,medium,167,346.83
+249,4,11,24,yes,car,21.4,petrol,3,no,veg,low,medium,high,3,low,low,yes,no,high,low,high,4,low,99,332.68
+255,3,11,24,no,bike,27.0,diesel,5,no,veg,medium,low,low,4,low,high,yes,no,high,low,high,4,low,283,461.88
+264,12,8,24,yes,car,34.8,none,7,no,veg,low,low,medium,5,medium,medium,no,no,high,low,medium,6,medium,296,595.18
+298,11,2,24,no,walking,35.1,petrol,6,yes,veg,low,medium,low,5,high,medium,no,yes,low,high,medium,0,medium,205,597.76
+239,12,8,24,no,car,8.6,diesel,1,no,non-veg,medium,medium,low,2,medium,low,yes,yes,high,high,high,1,medium,294,447.25
+89,12,11,24,no,car,25.0,petrol,0,no,non-veg,medium,high,low,3,low,low,yes,no,medium,high,high,10,medium,177,367.64
+262,2,6,24,no,car,20.6,petrol,2,no,veg,medium,low,medium,1,low,low,yes,no,medium,low,high,10,medium,239,333.23
+257,12,7,24,yes,motorbike,43.5,petrol,1,no,veg,low,low,medium,0,high,low,yes,no,high,medium,high,5,medium,130,397.48
+286,5,11,24,no,motorbike,31.6,petrol,0,no,veg,medium,high,high,1,high,medium,yes,no,low,high,low,1,high,167,362.22
+131,1,8,24,no,car,26.6,diesel,4,no,non-veg,low,low,low,1,high,medium,no,yes,high,low,high,3,low,249,390.94
+160,2,15,24,no,car,5.8,diesel,7,no,veg,medium,high,high,3,medium,medium,no,no,medium,medium,high,9,medium,142,321.05
+102,4,6,24,no,bike,30.3,diesel,2,no,non-veg,medium,high,low,7,high,high,no,no,high,low,high,5,medium,168,410.99
+73,8,8,24,no,car,5.9,petrol,4,no,non-veg,medium,high,high,0,medium,medium,yes,no,low,low,low,6,high,268,312.94
+203,1,10,24,yes,public transport,16.9,petrol,5,yes,veg,high,low,medium,2,medium,medium,yes,no,medium,medium,medium,9,low,269,363.9
+266,9,4,24,yes,motorbike,7.1,EV,0,yes,veg,medium,high,low,6,medium,medium,no,no,high,medium,medium,4,medium,210,413.68
+237,7,9,24,no,bike,34.6,none,4,no,non-veg,high,high,high,1,medium,medium,no,no,low,low,low,7,low,168,470.19
+173,1,3,24,no,car,10.3,petrol,7,no,veg,medium,medium,medium,0,high,medium,no,no,low,low,medium,5,medium,171,320.7
+286,10,12,24,no,cycling,19.6,hybrid,7,yes,veg,medium,medium,medium,2,medium,high,no,no,high,low,low,4,low,155,496.34
+90,12,8,24,no,bike,44.8,diesel,5,no,veg,medium,low,medium,6,medium,low,no,no,low,low,medium,3,low,105,447.23
+206,4,14,24,no,public transport,10.2,diesel,7,no,non-veg,low,low,medium,1,low,low,no,yes,high,low,medium,5,medium,255,424.14
+64,6,3,24,yes,car,25.4,diesel,0,no,non-veg,medium,medium,medium,0,low,medium,yes,yes,low,medium,medium,5,low,187,247.98
+94,7,15,24,no,bike,21.0,petrol,0,no,non-veg,medium,medium,high,6,medium,low,no,yes,medium,medium,medium,5,low,87,313.98
+114,0,5,24,yes,car,0.9,petrol,7,no,non-veg,medium,medium,low,3,low,high,yes,yes,high,medium,medium,0,low,212,223.42
+138,5,8,24,no,motorbike,39.6,diesel,4,no,non-veg,low,medium,medium,7,low,high,yes,no,medium,high,low,5,low,218,485.97
+120,0,4,24,no,cycling,3.5,petrol,0,yes,non-veg,low,medium,high,5,medium,low,no,no,medium,high,low,0,high,121,273.64
+58,1,3,24,no,bike,23.7,none,1,no,veg,high,medium,low,5,medium,low,yes,yes,medium,low,low,4,medium,298,146.09
+137,0,12,24,yes,car,28.0,diesel,7,no,veg,medium,high,low,1,high,medium,yes,yes,high,low,low,6,high,198,371.93
+178,10,11,24,no,car,31.4,petrol,0,no,non-veg,low,low,high,1,medium,medium,yes,yes,low,high,medium,0,medium,248,342.57
+285,4,8,24,no,bike,34.4,EV,3,no,non-veg,medium,medium,medium,6,high,low,yes,no,medium,low,high,0,high,187,481.41
+185,9,2,24,no,car,12.7,petrol,5,no,non-veg,medium,low,medium,0,high,high,yes,no,low,low,low,5,medium,226,437.35
+265,8,15,24,yes,car,0.5,diesel,7,yes,veg,high,medium,low,5,high,medium,yes,no,medium,low,low,6,medium,255,393.62
+112,5,9,24,no,public transport,36.2,EV,0,no,non-veg,low,high,medium,1,medium,medium,yes,no,low,medium,high,5,medium,260,316.14
+188,10,4,24,no,bike,26.8,none,3,no,non-veg,low,high,low,2,medium,low,yes,yes,medium,medium,medium,4,medium,262,421.12
+292,10,13,24,yes,car,41.8,hybrid,0,no,veg,high,low,medium,1,high,high,no,no,medium,high,high,5,medium,199,408.75
+130,0,13,24,yes,walking,41.1,EV,0,yes,veg,low,high,high,5,low,low,yes,yes,low,high,high,2,low,268,211.63
+185,12,14,24,yes,car,42.2,EV,4,no,veg,low,low,low,4,low,high,yes,no,low,medium,medium,8,low,239,435.58
+212,0,3,24,no,cycling,24.3,none,1,no,veg,high,medium,medium,7,medium,medium,no,no,medium,medium,low,4,medium,125,325.14
+212,1,4,24,no,car,16.7,petrol,7,yes,veg,medium,low,high,5,low,medium,no,no,medium,low,medium,1,medium,171,377.95
+82,8,6,24,no,walking,39.6,petrol,5,no,veg,low,high,medium,2,high,high,no,no,high,low,low,9,low,243,433.67
+172,2,12,24,yes,motorbike,22.6,petrol,7,no,veg,low,medium,high,0,medium,high,yes,no,medium,low,low,9,low,225,390.77
+54,0,9,24,no,public transport,9.2,petrol,1,no,non-veg,low,medium,medium,2,medium,medium,no,yes,low,low,low,6,medium,153,246.86
+283,4,11,24,no,cycling,42.7,EV,2,no,non-veg,low,high,high,4,medium,low,no,yes,medium,low,high,2,high,175,430.61
+280,6,8,24,no,car,44.1,diesel,4,no,non-veg,high,low,low,4,medium,high,no,no,low,low,medium,0,low,97,520.27
+299,5,8,24,no,cycling,23.3,diesel,4,no,veg,medium,low,low,1,low,medium,no,no,high,medium,low,2,low,219,473.37
+90,11,13,24,yes,bike,3.8,petrol,1,no,veg,high,high,low,1,medium,low,no,yes,high,high,medium,8,high,194,311.18
+77,0,8,24,no,bike,19.4,EV,6,no,non-veg,high,medium,medium,5,high,high,no,no,medium,medium,medium,4,medium,151,368.92
+184,4,9,24,no,car,40.2,petrol,4,no,veg,medium,low,high,3,medium,low,no,no,medium,high,medium,6,low,125,424.65
+250,4,2,24,no,motorbike,45.1,EV,7,yes,non-veg,low,medium,medium,7,high,low,yes,no,low,medium,low,2,high,262,612.05
+121,5,5,24,no,car,10.2,diesel,1,yes,non-veg,medium,medium,medium,2,low,low,no,no,medium,medium,medium,3,medium,117,336.55
+61,2,14,24,no,motorbike,3.3,petrol,4,no,veg,high,low,high,5,low,medium,no,no,high,medium,high,0,medium,285,263.61
+211,4,7,24,no,motorbike,43.9,petrol,0,no,non-veg,high,low,medium,3,low,medium,yes,no,low,low,low,2,high,209,343.6
+82,6,10,24,yes,public transport,19.5,petrol,1,no,veg,low,low,medium,5,medium,medium,no,no,low,low,low,6,high,88,224.93
+97,4,14,24,yes,public transport,27.1,hybrid,1,no,veg,medium,medium,medium,7,high,medium,yes,no,medium,high,low,3,low,187,267.07
+296,4,3,24,no,bike,48.4,none,7,no,non-veg,medium,high,medium,7,high,medium,yes,no,high,high,low,1,low,212,679.25
+200,4,2,24,no,car,3.3,diesel,3,yes,veg,high,high,low,4,medium,medium,no,no,medium,low,medium,4,low,177,349.86
+111,9,14,24,yes,car,32.4,petrol,4,no,non-veg,low,medium,high,1,medium,low,yes,yes,high,low,high,4,low,98,378.44
+265,9,11,24,yes,car,3.7,diesel,4,no,veg,medium,low,low,1,high,high,yes,yes,low,medium,high,1,low,150,314.99
+86,2,13,24,yes,car,18.8,EV,1,no,veg,high,high,low,7,low,low,yes,no,medium,low,low,10,low,118,202.72
+148,0,15,24,no,car,40.2,hybrid,0,no,veg,medium,medium,high,5,low,high,yes,no,high,medium,medium,5,high,121,241.55
+221,4,3,24,yes,car,21.7,petrol,0,no,non-veg,medium,low,medium,7,high,low,yes,no,low,low,medium,9,high,224,360.99
+153,8,8,24,no,cycling,49.9,petrol,5,no,veg,low,high,medium,1,medium,high,yes,yes,medium,medium,medium,3,medium,270,522.22
+263,0,4,24,yes,motorbike,28.0,EV,0,yes,veg,low,high,medium,0,high,low,yes,yes,low,low,medium,0,medium,169,243.05
+268,2,11,24,no,car,16.1,petrol,4,no,non-veg,medium,high,medium,5,medium,low,no,no,low,medium,low,2,low,253,478.99
+84,12,3,24,yes,motorbike,11.0,petrol,6,no,veg,high,high,low,4,high,high,no,yes,low,low,medium,8,low,298,364.17
+242,12,15,24,no,car,17.5,petrol,3,no,non-veg,low,low,medium,6,low,high,yes,yes,high,medium,medium,9,low,186,500.53
+276,3,12,24,yes,bike,18.6,diesel,1,yes,veg,medium,low,medium,5,low,medium,no,no,medium,high,high,6,medium,299,433.57
+150,0,8,24,no,motorbike,3.4,hybrid,2,no,non-veg,medium,medium,high,5,medium,high,yes,yes,high,medium,high,5,low,227,324.23
+224,0,14,24,yes,bike,18.5,none,3,yes,non-veg,low,low,medium,1,medium,medium,yes,no,medium,high,low,0,high,277,329.3
+255,7,14,24,no,bike,23.2,diesel,7,no,veg,medium,medium,high,4,low,high,yes,no,medium,high,low,8,medium,215,496.87
+180,1,3,24,no,cycling,36.1,diesel,7,no,veg,high,high,low,5,low,medium,no,yes,medium,high,high,8,low,175,538.18
+50,11,4,24,no,walking,32.8,petrol,6,yes,non-veg,high,high,medium,1,low,medium,no,no,high,high,medium,0,low,226,492.36
+54,7,12,24,no,motorbike,35.4,diesel,2,no,veg,medium,medium,medium,7,high,medium,yes,no,high,medium,high,5,medium,111,355.27
+267,6,8,24,no,motorbike,0.4,petrol,3,yes,non-veg,medium,high,high,2,medium,medium,yes,no,high,high,low,6,high,205,439.0
+296,9,15,24,no,motorbike,10.9,diesel,0,no,veg,low,high,low,4,low,high,yes,no,low,low,medium,1,medium,226,408.42
+191,9,5,24,no,car,33.1,petrol,4,no,veg,high,medium,medium,3,low,low,no,no,medium,medium,medium,9,low,103,492.13
+152,1,14,24,no,bike,24.2,petrol,6,yes,veg,low,low,high,0,low,low,no,no,medium,high,high,7,medium,103,377.25
+76,5,15,24,no,car,0.3,petrol,2,yes,non-veg,high,low,low,3,medium,medium,yes,no,high,high,low,7,low,263,335.94
+186,5,2,24,no,bike,40.2,petrol,6,no,veg,low,medium,high,6,low,medium,no,no,low,high,low,5,high,288,558.99
+256,2,14,24,no,motorbike,38.6,petrol,3,yes,non-veg,high,low,low,7,high,low,yes,yes,low,high,medium,8,medium,199,499.92
+64,10,15,24,no,car,27.4,petrol,4,yes,non-veg,high,low,high,4,low,medium,no,yes,medium,high,high,2,medium,97,378.09
+139,1,6,24,yes,cycling,3.3,none,6,no,veg,high,low,high,5,low,high,no,yes,low,high,high,1,medium,219,213.25
+91,11,13,24,no,walking,38.3,diesel,2,no,veg,low,medium,medium,1,high,low,yes,no,low,high,high,1,medium,120,322.72
+173,0,10,24,no,public transport,29.2,diesel,1,no,non-veg,medium,high,medium,6,high,medium,no,yes,high,medium,high,5,low,166,409.38
+254,5,9,24,yes,motorbike,39.1,hybrid,3,yes,veg,medium,low,low,4,low,high,no,no,medium,high,low,6,low,255,452.21
+228,11,13,24,no,walking,37.6,none,1,no,non-veg,high,high,high,0,high,medium,yes,no,high,high,low,5,low,161,408.52
+112,4,10,24,yes,car,40.2,diesel,0,yes,veg,low,medium,medium,4,medium,high,yes,yes,high,high,low,10,high,271,236.56
+145,10,11,24,no,public transport,25.9,hybrid,1,yes,veg,high,low,low,6,high,high,no,no,low,medium,medium,2,medium,223,322.6
+280,8,15,24,yes,car,7.0,petrol,1,no,non-veg,high,high,medium,1,medium,medium,yes,no,medium,medium,high,4,low,287,404.64
+290,0,10,24,no,public transport,33.6,petrol,5,no,veg,low,medium,medium,3,medium,medium,yes,yes,low,low,high,7,high,230,473.16
+101,6,8,24,no,car,31.0,diesel,3,yes,veg,high,medium,low,2,high,medium,yes,no,high,high,low,5,low,293,377.31
+145,4,5,24,no,walking,37.1,EV,0,no,veg,medium,high,low,3,low,medium,no,no,medium,medium,medium,1,low,246,293.12
+181,4,6,24,no,cycling,8.5,EV,1,no,veg,medium,low,low,1,medium,high,no,no,medium,low,high,6,low,112,307.64
+271,1,2,24,no,car,9.7,petrol,7,no,veg,medium,medium,medium,6,medium,medium,no,yes,medium,low,medium,7,medium,103,430.19
+278,10,15,24,no,bike,44.5,petrol,4,no,non-veg,medium,low,medium,1,low,low,no,no,medium,high,low,3,medium,140,567.94
+200,2,2,24,yes,cycling,37.5,diesel,2,no,veg,high,high,medium,7,low,low,yes,no,low,high,medium,0,medium,134,353.48
+280,6,4,24,no,bike,45.4,petrol,1,yes,veg,medium,medium,high,0,low,low,no,no,medium,high,medium,1,medium,268,407.67
+286,5,14,24,yes,walking,37.9,diesel,0,yes,non-veg,medium,medium,high,4,medium,low,no,yes,high,medium,medium,3,low,163,396.17
+192,11,15,24,no,motorbike,29.9,EV,1,no,veg,medium,low,medium,7,medium,high,yes,no,high,medium,medium,6,medium,247,349.18
+220,1,9,24,no,bike,32.7,EV,2,no,veg,high,medium,low,4,medium,medium,yes,no,medium,medium,low,1,low,265,367.46
+78,5,15,24,no,car,44.5,hybrid,0,no,non-veg,low,high,medium,3,low,medium,yes,no,medium,low,high,5,medium,198,310.72
+85,1,3,24,no,car,28.9,hybrid,3,no,non-veg,high,medium,medium,6,medium,medium,no,no,high,high,medium,1,medium,151,351.59
+62,1,5,24,no,public transport,31.6,diesel,0,no,veg,medium,medium,medium,2,high,high,no,no,low,low,medium,6,medium,153,198.4
+209,1,3,24,no,bike,7.8,EV,3,no,non-veg,low,medium,medium,2,medium,medium,no,no,high,medium,high,1,medium,208,342.61
+120,10,15,24,yes,motorbike,23.7,diesel,0,no,veg,low,high,medium,0,medium,high,no,no,low,medium,low,2,medium,164,258.8
+236,2,6,24,no,bike,35.8,petrol,7,no,non-veg,medium,medium,high,1,high,medium,yes,no,medium,medium,low,8,low,232,551.96
+292,1,10,24,yes,motorbike,13.5,petrol,6,no,veg,high,high,low,0,high,high,no,yes,medium,high,high,3,high,175,393.39
+135,3,2,24,no,walking,10.1,petrol,2,yes,veg,medium,high,medium,4,medium,medium,no,no,medium,low,low,4,low,132,303.65
+77,8,6,24,no,cycling,15.7,diesel,2,no,veg,high,medium,low,5,high,low,yes,no,high,high,high,8,low,268,378.11
+115,5,15,24,no,bike,12.1,diesel,0,yes,veg,low,low,high,5,medium,medium,no,yes,low,low,low,6,medium,253,242.31
+219,0,10,24,yes,public transport,10.7,hybrid,6,no,veg,medium,medium,low,5,high,medium,yes,no,medium,low,low,7,medium,189,321.92
+94,7,2,24,no,public transport,21.2,petrol,1,no,non-veg,high,high,low,1,low,low,no,yes,medium,medium,medium,10,low,281,363.31
+111,11,10,24,yes,motorbike,45.4,petrol,2,no,veg,high,low,medium,0,low,medium,no,no,high,low,low,2,high,139,293.7
+234,6,9,24,no,cycling,25.4,none,7,no,veg,low,medium,medium,7,low,medium,no,no,low,high,high,10,high,130,491.36
+294,9,5,24,yes,car,9.4,petrol,3,no,veg,medium,high,low,6,high,low,no,yes,high,medium,medium,10,medium,200,457.6
+183,2,13,24,no,car,3.8,diesel,3,no,veg,low,medium,medium,3,medium,high,yes,no,medium,low,high,3,medium,152,292.35
+77,0,12,24,no,walking,34.8,diesel,4,no,non-veg,medium,medium,medium,4,low,medium,no,yes,low,low,high,6,medium,291,385.47
+77,4,11,24,no,bike,19.1,diesel,5,no,veg,high,low,low,5,low,high,yes,no,high,medium,low,3,low,255,341.07
+157,12,6,24,no,public transport,41.1,petrol,6,no,veg,high,low,medium,6,high,medium,no,no,low,high,high,1,medium,291,564.41
+93,3,14,24,no,walking,33.0,petrol,5,no,veg,low,high,high,2,high,medium,no,no,medium,medium,medium,9,high,247,401.54
+133,9,6,24,no,car,39.8,petrol,5,no,non-veg,high,low,medium,7,medium,medium,no,yes,low,medium,medium,5,high,86,491.64
+79,7,12,24,no,walking,13.6,diesel,3,yes,veg,medium,low,high,0,medium,medium,yes,yes,medium,high,high,8,high,154,251.06
+239,0,13,24,no,bike,34.6,diesel,7,no,veg,medium,high,medium,4,medium,high,no,no,medium,medium,medium,1,low,292,535.64
+124,9,7,24,no,motorbike,13.2,petrol,7,no,veg,medium,medium,medium,4,medium,low,no,no,medium,low,medium,0,low,98,362.51
+177,0,8,24,no,motorbike,47.0,diesel,4,no,veg,medium,high,low,2,high,high,no,yes,medium,medium,medium,7,low,222,480.74
+299,11,9,24,no,cycling,31.8,hybrid,5,yes,veg,medium,high,low,7,low,high,yes,yes,medium,medium,low,0,medium,149,481.07
+296,3,15,24,yes,car,16.2,petrol,5,no,non-veg,medium,low,high,2,medium,medium,yes,yes,low,high,low,0,low,268,411.58
+141,7,9,24,no,bike,13.5,diesel,0,no,non-veg,medium,low,high,2,medium,high,yes,no,medium,medium,medium,2,low,135,319.08
+266,4,12,24,yes,public transport,9.5,EV,0,no,non-veg,low,high,medium,5,medium,medium,no,no,high,high,low,4,medium,217,392.8
+280,1,15,24,no,public transport,34.7,petrol,0,no,veg,high,medium,low,7,medium,high,no,yes,high,low,low,8,medium,253,403.67
+239,5,14,24,no,public transport,10.9,petrol,1,no,veg,medium,low,low,5,medium,high,no,no,low,high,low,10,medium,159,354.81
+274,4,3,24,no,car,29.8,diesel,5,no,veg,low,high,medium,0,low,low,yes,yes,low,medium,medium,9,high,188,490.06
+178,1,10,24,no,car,13.2,hybrid,7,no,non-veg,high,low,medium,2,medium,high,yes,no,high,medium,medium,1,low,282,402.27
+170,12,8,24,no,bike,33.1,hybrid,7,no,veg,high,high,low,3,low,medium,no,no,medium,low,high,0,low,264,516.14
+76,10,5,24,no,public transport,40.7,diesel,1,no,non-veg,high,low,high,4,low,medium,no,no,medium,medium,medium,0,medium,114,331.72
+239,10,5,24,no,car,38.9,EV,7,no,veg,medium,low,medium,7,low,medium,no,no,high,high,medium,7,medium,151,598.01
+170,10,12,24,yes,car,38.0,petrol,4,yes,veg,low,low,high,2,high,low,no,no,medium,high,medium,9,medium,171,453.01
+165,2,9,24,no,cycling,9.4,diesel,6,yes,veg,medium,high,high,7,medium,medium,yes,no,medium,low,medium,9,low,82,379.38
+254,8,5,24,yes,car,4.4,diesel,3,no,veg,low,medium,high,4,medium,high,no,no,high,medium,medium,9,low,145,356.05
+282,6,14,24,no,cycling,34.9,petrol,5,no,non-veg,high,high,medium,1,high,low,no,no,medium,low,high,1,medium,260,561.28
+52,6,7,24,no,public transport,18.4,EV,7,yes,non-veg,low,medium,medium,6,medium,low,yes,yes,low,high,high,8,high,285,333.26
+152,10,6,24,no,public transport,21.6,diesel,3,no,veg,low,medium,medium,1,medium,low,yes,no,low,high,high,8,high,131,373.84
+247,5,4,24,no,car,1.6,petrol,7,no,veg,medium,low,medium,2,medium,medium,yes,no,low,low,high,1,medium,172,334.44
+249,7,14,24,no,car,13.0,none,6,no,non-veg,medium,medium,medium,4,medium,high,yes,yes,high,high,medium,2,medium,260,439.03
+204,3,15,24,yes,public transport,1.7,petrol,0,no,non-veg,high,medium,high,6,medium,high,no,yes,low,high,medium,1,high,261,335.82
+186,7,11,24,no,public transport,44.0,petrol,5,yes,veg,medium,medium,high,1,medium,high,yes,no,low,medium,high,5,medium,126,478.93
+111,3,12,24,no,public transport,12.2,petrol,2,no,veg,low,low,high,2,high,medium,yes,yes,high,high,medium,6,medium,82,246.59
+214,7,3,24,no,car,27.9,hybrid,1,no,veg,low,high,high,4,high,low,yes,no,low,medium,high,5,high,272,391.93
+274,8,10,24,no,public transport,1.9,EV,1,no,veg,medium,low,low,2,low,high,no,no,low,medium,high,2,medium,222,378.47
+100,2,11,24,no,public transport,33.3,petrol,5,yes,veg,low,high,low,5,low,high,yes,no,low,medium,high,2,high,163,354.18
+283,2,10,24,yes,public transport,16.2,EV,6,no,veg,medium,low,medium,4,medium,medium,no,no,low,medium,medium,1,low,293,391.41
+221,10,2,24,no,public transport,44.9,petrol,0,no,veg,medium,medium,medium,1,medium,medium,yes,no,medium,medium,high,1,medium,113,326.69
+201,12,11,24,no,public transport,44.4,hybrid,1,no,veg,high,medium,high,2,low,high,yes,no,high,low,medium,10,high,129,392.43
+256,1,4,24,yes,motorbike,16.3,diesel,0,yes,veg,high,medium,medium,7,high,high,yes,yes,high,high,medium,4,low,112,305.73
+108,12,9,24,no,car,45.0,diesel,4,no,non-veg,high,medium,medium,1,low,medium,yes,no,medium,medium,medium,10,medium,152,507.15
+167,9,7,24,yes,bike,49.8,none,3,no,non-veg,high,medium,medium,2,high,high,yes,yes,medium,medium,high,10,low,82,371.8
+209,2,6,24,yes,car,41.3,petrol,6,no,veg,low,medium,low,7,high,low,yes,yes,medium,high,high,7,high,81,516.71
+145,2,6,24,yes,bike,42.2,petrol,2,no,non-veg,low,high,medium,7,high,medium,no,no,low,medium,low,5,medium,211,417.76
+265,4,7,24,no,bike,12.5,diesel,3,no,non-veg,medium,medium,high,0,low,medium,no,yes,low,medium,medium,8,low,95,397.89
+282,4,8,24,no,car,28.8,none,3,no,veg,high,high,low,7,low,low,yes,no,high,high,medium,10,medium,261,474.85
+229,1,2,24,no,car,3.4,petrol,4,yes,veg,high,low,medium,1,medium,low,yes,yes,low,high,high,4,medium,112,274.66
+162,11,10,24,no,car,4.7,petrol,1,no,non-veg,high,medium,medium,1,low,low,no,yes,low,low,medium,9,medium,88,324.1
+111,9,4,24,no,public transport,49.9,petrol,2,yes,non-veg,low,medium,low,3,medium,medium,no,yes,medium,medium,low,3,medium,136,435.77
+290,12,5,24,no,cycling,16.3,diesel,1,no,non-veg,high,medium,low,6,medium,high,yes,yes,medium,high,medium,8,high,119,466.02
+235,5,11,24,no,car,37.4,petrol,5,no,non-veg,medium,medium,high,5,low,high,no,no,low,medium,medium,9,medium,131,556.34
+101,4,2,24,yes,cycling,40.3,EV,3,no,non-veg,low,medium,medium,1,low,medium,no,no,low,medium,low,10,medium,289,385.3
+61,5,14,24,no,motorbike,42.9,none,5,yes,veg,medium,low,low,4,high,medium,no,no,medium,low,medium,4,low,95,395.33
+88,0,12,24,yes,car,49.9,diesel,0,no,veg,low,low,low,6,low,high,yes,no,medium,low,high,0,high,215,210.79
+179,4,11,24,no,car,12.1,petrol,3,no,veg,medium,low,medium,7,low,low,yes,yes,low,high,high,4,low,166,326.24
+180,8,4,24,no,motorbike,2.0,diesel,1,yes,veg,medium,medium,medium,2,medium,high,yes,no,medium,high,low,4,medium,139,341.55
+162,11,3,24,yes,public transport,20.6,petrol,3,yes,non-veg,medium,medium,medium,0,high,high,no,yes,medium,high,high,4,high,243,421.59
+150,9,3,24,yes,public transport,6.5,hybrid,0,yes,veg,medium,high,low,4,medium,low,no,no,high,high,medium,1,low,82,287.61
+162,1,15,24,no,car,1.1,diesel,4,no,non-veg,high,high,high,6,low,high,yes,no,medium,low,low,5,medium,94,279.14
+233,0,2,24,no,car,18.0,petrol,5,no,veg,medium,low,medium,4,medium,high,no,no,low,low,low,4,low,181,393.36
+130,9,9,24,yes,bike,39.2,EV,7,no,veg,medium,high,medium,4,high,low,no,no,medium,high,low,1,medium,289,534.89
+236,12,4,24,no,car,28.3,diesel,5,yes,veg,high,high,medium,4,high,low,no,no,high,medium,high,9,medium,102,533.19
+162,10,4,24,yes,car,15.6,diesel,1,no,veg,high,medium,medium,6,medium,low,no,no,low,medium,low,7,high,210,346.1
+51,8,7,24,no,car,32.7,petrol,3,no,non-veg,low,medium,high,0,medium,medium,no,no,medium,high,low,5,high,237,392.99
+179,9,14,24,no,public transport,11.6,hybrid,1,no,non-veg,medium,high,high,7,medium,medium,yes,yes,low,medium,high,10,medium,252,421.33
+269,8,9,24,yes,cycling,0.7,none,4,no,non-veg,low,medium,medium,3,low,medium,no,no,low,low,medium,9,medium,96,321.67
+103,8,14,24,yes,bike,38.2,diesel,3,yes,veg,low,high,high,5,medium,low,no,no,medium,high,high,10,medium,193,427.95
+136,5,10,24,yes,walking,31.2,none,7,yes,veg,medium,low,high,7,high,high,yes,no,low,high,high,2,low,265,404.16
+278,7,10,24,no,car,38.1,petrol,3,yes,veg,high,low,high,1,high,medium,yes,yes,high,low,low,8,medium,137,427.17
+273,10,5,24,yes,bike,1.9,diesel,7,no,veg,low,medium,low,6,low,low,no,no,medium,high,high,10,high,189,420.88
+274,12,15,24,no,car,41.9,diesel,1,yes,non-veg,high,medium,medium,4,low,medium,yes,no,medium,medium,low,10,medium,264,490.61
+178,0,6,24,yes,motorbike,31.0,diesel,1,no,non-veg,high,high,low,7,medium,medium,no,no,medium,medium,medium,3,low,214,390.38
+196,9,3,24,no,cycling,28.2,diesel,0,no,non-veg,high,high,high,1,high,medium,yes,yes,medium,high,medium,2,low,246,382.24
+175,3,12,24,no,motorbike,31.2,petrol,6,no,veg,low,medium,low,6,high,low,yes,no,low,high,low,6,medium,157,477.44
+179,0,10,24,no,bike,43.2,petrol,6,no,non-veg,high,low,medium,1,low,low,yes,no,high,low,high,7,low,265,512.32
+102,7,9,24,no,motorbike,29.3,petrol,4,no,veg,medium,high,medium,4,low,high,yes,no,high,low,medium,6,medium,263,401.5
+221,0,4,24,no,car,29.0,petrol,6,no,non-veg,medium,medium,medium,3,medium,high,no,no,low,low,low,0,medium,222,494.88
+267,2,12,24,no,walking,49.5,EV,0,yes,veg,low,low,medium,6,medium,medium,no,no,low,medium,high,0,medium,123,285.64
+209,12,13,24,no,motorbike,37.8,petrol,5,no,veg,low,medium,high,1,high,medium,yes,yes,low,low,medium,4,low,91,488.92
+247,3,14,24,no,bike,22.1,petrol,7,no,veg,high,high,medium,2,medium,medium,yes,yes,medium,medium,medium,7,medium,87,444.16
+209,7,10,24,yes,motorbike,35.4,diesel,3,no,non-veg,medium,high,high,1,high,high,yes,no,medium,low,medium,9,high,159,461.47
+296,5,4,24,no,motorbike,19.5,diesel,1,no,veg,low,medium,low,5,medium,medium,yes,no,high,medium,high,10,high,120,455.32
+117,9,10,24,no,car,11.4,hybrid,3,no,veg,low,medium,medium,4,high,high,no,yes,high,low,low,2,medium,241,346.13
+232,11,3,24,yes,public transport,29.8,diesel,3,no,non-veg,medium,high,medium,0,medium,medium,yes,no,medium,high,low,7,low,125,449.2
+252,6,13,24,no,car,46.4,petrol,2,no,veg,low,medium,low,1,high,medium,yes,no,medium,low,medium,2,high,295,459.94
+233,7,11,24,no,public transport,46.5,hybrid,5,no,veg,high,medium,medium,3,low,medium,yes,no,medium,medium,low,3,medium,108,449.2
+172,1,10,24,no,public transport,17.1,diesel,2,yes,veg,low,low,medium,2,medium,high,yes,yes,medium,high,high,9,low,95,308.44
+194,12,9,24,no,public transport,26.4,petrol,6,no,veg,low,high,medium,2,low,high,yes,yes,medium,high,medium,6,low,212,506.17
+87,9,10,24,no,motorbike,10.6,diesel,3,no,non-veg,medium,low,high,0,medium,low,yes,no,medium,low,low,2,low,84,270.53
+73,10,6,24,yes,motorbike,49.8,none,7,no,non-veg,medium,low,medium,7,medium,medium,no,no,medium,low,low,3,low,109,538.79
+118,7,12,24,no,car,49.1,petrol,1,no,veg,medium,medium,low,5,low,medium,no,no,medium,high,high,7,low,196,403.74
+165,2,12,24,no,public transport,32.5,petrol,7,no,non-veg,medium,low,low,0,high,medium,no,no,medium,medium,high,3,high,257,555.18
+147,6,3,24,yes,car,40.2,petrol,3,yes,veg,high,medium,medium,5,low,high,yes,no,high,high,medium,8,medium,84,381.99
+247,2,9,24,yes,bike,35.8,petrol,5,no,veg,medium,low,low,1,high,high,yes,no,medium,medium,medium,3,medium,220,417.01
+263,6,13,24,no,car,29.7,diesel,7,no,veg,low,medium,low,4,high,high,no,no,medium,medium,low,3,high,128,543.02
+188,10,7,24,yes,car,2.7,diesel,2,no,veg,medium,low,medium,3,low,high,no,no,medium,medium,medium,4,medium,168,353.31
+289,11,9,24,no,motorbike,22.7,petrol,1,yes,veg,high,low,medium,2,medium,low,no,no,medium,high,low,0,high,129,430.57
+193,12,12,24,yes,car,33.7,none,3,no,non-veg,medium,low,medium,0,low,high,yes,yes,low,high,medium,6,high,93,351.2
+146,1,6,24,yes,public transport,33.9,hybrid,4,no,non-veg,low,high,high,3,low,high,yes,no,low,low,medium,8,medium,187,354.19
+250,9,11,24,yes,car,18.7,diesel,5,no,veg,high,high,medium,5,medium,medium,no,yes,medium,medium,high,8,high,125,458.49
+173,5,3,24,no,car,47.1,hybrid,5,no,veg,medium,low,medium,4,high,high,no,no,medium,low,medium,0,medium,297,546.36
+236,2,7,24,no,motorbike,8.4,petrol,4,yes,non-veg,medium,high,high,2,low,low,no,no,high,medium,high,5,low,161,413.64
+119,2,6,24,no,car,25.0,diesel,7,no,non-veg,low,medium,medium,2,medium,high,no,yes,medium,high,medium,2,medium,205,468.39
+257,8,13,24,no,car,34.5,diesel,3,no,non-veg,low,high,medium,5,medium,medium,no,no,medium,medium,high,3,medium,163,551.06
+142,6,14,24,yes,public transport,34.9,hybrid,5,no,veg,medium,medium,medium,4,high,low,no,no,low,high,medium,7,high,113,401.08
+52,4,13,24,no,car,32.4,hybrid,1,no,non-veg,low,medium,low,2,low,medium,no,no,low,medium,medium,3,low,150,261.35
+197,11,6,24,no,public transport,13.8,petrol,3,yes,veg,medium,low,medium,4,medium,medium,no,yes,high,high,high,7,medium,254,458.66
+236,9,14,24,no,car,7.8,none,3,no,veg,medium,medium,medium,2,medium,low,no,no,low,high,low,3,low,139,351.52
+213,6,2,24,yes,car,31.8,petrol,2,no,veg,low,high,high,1,medium,low,yes,yes,medium,low,low,8,low,153,311.67
+196,8,3,24,no,public transport,30.0,hybrid,5,no,veg,high,medium,high,5,high,medium,yes,yes,medium,low,low,5,low,286,439.57
+139,0,9,24,yes,car,9.0,none,5,no,veg,high,low,medium,4,high,medium,no,yes,medium,medium,high,0,medium,160,207.69
+244,6,14,24,no,car,35.3,petrol,4,no,veg,high,low,low,3,low,high,yes,yes,high,low,low,9,high,218,475.29
+196,5,15,24,no,bike,22.8,EV,2,no,veg,low,high,low,7,medium,high,no,no,medium,medium,high,1,low,177,364.44
+197,9,14,24,no,car,33.4,petrol,7,yes,non-veg,low,medium,medium,1,medium,medium,yes,no,low,medium,medium,6,medium,170,545.47
+145,11,4,24,no,public transport,41.9,diesel,6,no,veg,medium,medium,medium,6,medium,high,yes,no,high,high,low,9,low,292,600.34
+248,8,11,24,no,car,8.5,diesel,7,no,veg,low,high,low,3,medium,medium,no,no,high,medium,medium,6,low,174,434.61
+101,0,4,24,no,public transport,1.0,diesel,7,no,veg,high,low,medium,5,medium,high,yes,yes,low,high,low,2,medium,257,235.86
+282,12,9,24,no,walking,39.0,none,2,no,non-veg,low,medium,low,2,medium,low,yes,no,low,high,medium,0,low,211,456.58
+210,3,9,24,no,bike,30.5,EV,5,no,veg,medium,high,high,6,high,medium,yes,yes,low,high,medium,7,medium,248,428.89
+217,8,3,24,no,walking,35.0,diesel,3,no,veg,medium,medium,low,3,low,medium,no,no,low,low,medium,9,low,266,463.41
+177,3,9,24,no,bike,41.9,hybrid,2,no,veg,medium,low,high,1,high,low,yes,no,high,medium,low,10,low,139,333.84
+88,9,12,24,no,cycling,40.1,none,4,no,non-veg,low,medium,high,6,medium,high,no,yes,medium,medium,medium,10,medium,192,441.17
+131,2,14,24,no,car,48.0,petrol,2,no,non-veg,medium,high,medium,6,medium,high,yes,no,medium,medium,high,9,medium,160,392.2
+153,8,14,24,no,public transport,26.8,none,4,yes,veg,low,low,high,4,high,medium,no,yes,high,medium,high,6,low,269,401.58
+178,12,2,24,yes,bike,24.4,petrol,7,no,veg,high,high,medium,0,medium,medium,yes,no,medium,high,high,9,medium,163,451.98
+60,1,7,24,no,bike,20.1,hybrid,6,yes,non-veg,low,high,medium,3,medium,high,yes,yes,medium,medium,low,7,high,104,305.55
+269,3,9,24,yes,motorbike,7.7,petrol,2,no,veg,high,low,medium,0,medium,high,yes,no,high,medium,high,0,medium,294,339.46
+234,5,4,24,no,public transport,28.6,petrol,4,no,non-veg,high,high,medium,5,medium,low,yes,yes,high,high,medium,2,low,286,488.17
+266,1,9,24,no,car,13.9,diesel,2,no,veg,low,medium,medium,3,high,medium,no,no,high,low,low,1,medium,112,403.58
+227,7,13,24,no,car,46.1,diesel,6,no,veg,high,medium,medium,3,high,medium,yes,no,medium,medium,high,0,medium,98,558.28
+200,7,2,24,no,public transport,29.2,petrol,7,no,veg,low,high,medium,4,low,medium,yes,no,high,high,high,4,low,136,522.65
+208,0,12,24,no,public transport,29.6,petrol,2,yes,veg,high,high,low,2,low,low,no,no,low,low,medium,2,high,94,314.72
+271,11,12,24,no,cycling,17.7,diesel,1,no,non-veg,medium,low,medium,1,medium,medium,yes,no,medium,medium,low,9,high,120,421.08
+91,2,10,24,no,public transport,2.6,none,4,no,non-veg,medium,medium,low,1,low,high,yes,no,high,low,low,7,high,276,223.86
+148,9,14,24,yes,cycling,1.6,petrol,6,yes,veg,medium,medium,low,1,medium,medium,no,yes,low,high,medium,5,high,287,303.04
+56,8,12,24,no,public transport,21.2,petrol,4,no,non-veg,low,medium,low,7,low,high,no,yes,high,medium,high,9,medium,139,389.59
+193,4,14,24,yes,car,4.2,diesel,4,no,veg,high,medium,low,5,medium,high,yes,no,medium,medium,low,8,medium,188,324.38
+139,5,10,24,no,car,30.3,petrol,0,no,veg,low,low,low,6,low,high,yes,no,low,medium,high,8,medium,175,302.35
+161,3,6,24,no,public transport,44.0,hybrid,6,yes,veg,medium,medium,high,2,medium,low,no,no,high,low,low,10,high,101,507.5
+298,9,11,24,no,motorbike,44.1,hybrid,2,no,non-veg,medium,medium,low,0,medium,high,yes,yes,low,low,high,5,medium,250,500.07
+293,1,5,24,yes,car,33.0,diesel,4,yes,non-veg,high,low,medium,1,medium,low,no,no,medium,medium,high,1,low,239,478.45
+109,10,12,24,yes,bike,10.6,petrol,5,yes,non-veg,low,high,low,7,high,medium,yes,yes,low,medium,medium,8,low,220,375.42
+162,7,7,24,no,cycling,43.1,hybrid,0,no,non-veg,medium,high,high,0,high,medium,no,no,high,medium,medium,1,high,245,346.2
+51,10,13,24,yes,motorbike,44.3,diesel,1,no,non-veg,medium,medium,medium,2,medium,medium,yes,no,low,medium,high,2,low,105,288.32
+178,12,8,24,yes,bike,9.8,hybrid,4,no,non-veg,high,low,medium,5,low,high,no,yes,low,medium,medium,5,medium,288,418.85
+97,5,6,24,yes,bike,36.9,diesel,7,yes,non-veg,low,medium,medium,2,high,high,yes,no,low,medium,medium,1,high,212,453.31
+189,4,12,24,no,car,14.3,hybrid,4,no,non-veg,low,low,medium,4,high,low,no,yes,high,medium,medium,4,medium,204,419.71
+246,8,14,24,no,bike,40.1,diesel,0,no,veg,low,low,medium,6,high,medium,yes,no,high,low,low,1,high,256,408.77
+86,0,11,24,no,bike,49.9,diesel,2,no,veg,high,high,low,1,low,medium,yes,no,high,high,high,3,medium,176,304.79
+209,4,10,24,yes,car,1.5,none,5,no,veg,low,low,high,5,high,medium,no,no,medium,high,low,10,low,298,335.73
+300,5,4,24,no,public transport,44.9,diesel,7,yes,veg,medium,low,medium,4,low,high,no,no,medium,low,high,10,high,212,666.64
+296,4,8,24,no,bike,31.1,diesel,1,no,veg,low,low,medium,1,high,medium,no,yes,low,medium,low,2,low,150,382.06
+58,5,11,24,no,public transport,48.7,petrol,7,no,veg,high,low,high,2,high,high,yes,no,medium,medium,high,4,medium,255,510.66
+282,5,11,24,yes,walking,23.3,diesel,4,yes,non-veg,high,low,medium,2,low,low,no,no,low,medium,low,5,low,97,433.66
+148,6,12,24,yes,car,42.4,diesel,2,yes,veg,medium,high,high,7,high,medium,yes,no,high,medium,medium,6,low,174,402.55
+196,3,6,24,yes,public transport,3.1,petrol,6,yes,veg,medium,low,medium,3,medium,medium,no,yes,high,low,medium,9,medium,213,314.5
+97,10,15,24,no,bike,16.8,petrol,5,yes,veg,low,low,high,3,high,low,no,no,medium,high,high,7,low,145,371.37
+257,7,8,24,no,walking,3.4,diesel,6,no,non-veg,low,low,low,2,low,medium,yes,no,low,low,medium,8,medium,206,416.1
+180,6,3,24,yes,car,48.8,hybrid,5,no,veg,low,high,high,2,high,high,no,no,high,medium,high,3,high,284,481.56
+197,8,5,24,yes,public transport,40.8,diesel,1,yes,veg,medium,medium,high,0,low,high,no,no,low,high,medium,3,low,121,307.7
+201,6,3,24,yes,motorbike,42.6,petrol,3,yes,non-veg,medium,medium,low,7,high,medium,yes,no,low,medium,medium,6,low,196,492.01
+103,2,15,24,no,car,46.9,EV,5,no,non-veg,high,high,low,6,medium,medium,no,no,low,low,high,9,medium,259,509.29
+169,2,14,24,yes,car,4.3,petrol,3,no,veg,medium,medium,medium,0,medium,low,yes,no,medium,high,low,9,medium,90,240.16
+210,7,14,24,no,public transport,19.3,diesel,6,no,veg,medium,medium,high,6,low,low,no,yes,high,high,medium,10,high,105,463.1
+201,4,13,24,no,public transport,3.6,petrol,5,no,veg,medium,low,low,4,high,medium,yes,no,medium,high,medium,8,low,228,381.33
+165,3,8,24,no,car,10.5,petrol,1,no,non-veg,medium,medium,medium,3,low,low,yes,no,low,medium,medium,10,high,273,379.57
+124,7,3,24,yes,motorbike,11.5,petrol,0,no,veg,low,medium,low,3,medium,high,yes,no,medium,low,medium,1,medium,247,245.78
+162,5,14,24,yes,bike,23.5,petrol,1,yes,veg,medium,medium,medium,7,low,high,no,no,high,high,medium,10,medium,135,328.44
+249,1,15,24,no,public transport,13.4,petrol,1,no,veg,medium,low,medium,2,high,high,no,no,low,medium,low,5,low,197,350.06
+213,3,12,24,no,car,5.0,petrol,0,no,veg,high,medium,high,2,low,medium,no,yes,low,high,high,9,medium,258,359.98
+215,11,2,24,no,walking,8.4,diesel,0,no,non-veg,high,low,medium,4,low,high,yes,no,high,medium,high,9,low,227,431.54
+153,10,10,24,no,car,7.4,diesel,2,no,veg,medium,low,high,5,low,medium,yes,no,high,medium,medium,7,low,288,403.56
+133,3,2,24,yes,bike,48.7,petrol,5,no,veg,low,medium,medium,5,medium,medium,no,no,high,high,medium,4,medium,287,496.78
+276,5,9,24,no,car,38.0,hybrid,6,yes,veg,medium,high,low,7,low,high,no,no,high,medium,low,4,high,136,602.47
+161,5,3,24,no,car,48.4,petrol,2,no,veg,medium,medium,medium,5,medium,medium,yes,no,low,low,high,7,medium,84,341.98
+266,0,13,24,yes,motorbike,22.0,diesel,0,yes,veg,low,medium,medium,3,high,low,yes,yes,low,low,low,0,medium,93,230.4
+148,7,9,24,no,car,13.9,petrol,3,yes,non-veg,high,low,high,0,high,high,no,no,medium,medium,medium,5,medium,103,365.73
+202,5,14,24,no,public transport,39.9,petrol,6,no,non-veg,high,low,high,5,medium,high,yes,no,medium,low,high,9,medium,147,575.91
+142,2,4,24,no,car,16.3,diesel,3,no,non-veg,high,low,low,1,low,high,no,no,high,medium,medium,8,high,259,387.58
+195,8,7,24,no,bike,15.0,diesel,1,no,non-veg,low,medium,low,7,medium,medium,no,no,high,medium,high,5,medium,127,430.07
+177,1,4,24,no,car,11.6,hybrid,4,no,non-veg,high,low,low,4,low,medium,no,yes,high,high,medium,6,low,295,410.82
+159,10,15,24,no,car,6.5,diesel,1,yes,veg,high,low,high,5,high,high,no,yes,low,medium,low,3,low,254,361.5
+131,7,8,24,yes,car,12.8,none,1,yes,non-veg,medium,high,high,1,low,low,yes,no,high,high,high,9,medium,139,259.79
+243,9,11,24,no,bike,17.8,petrol,4,no,non-veg,medium,low,high,5,medium,medium,no,no,high,low,low,0,medium,280,468.74
+103,2,10,24,no,bike,33.7,petrol,5,no,non-veg,high,medium,medium,0,medium,low,no,no,low,medium,high,8,low,82,437.59
+212,12,3,24,yes,bike,3.1,petrol,0,no,veg,medium,medium,medium,0,high,medium,yes,no,high,low,low,5,high,198,298.16
+257,11,13,24,no,motorbike,10.5,petrol,3,no,veg,medium,medium,medium,5,low,medium,no,no,low,high,high,2,medium,216,455.19
+238,4,13,24,no,motorbike,40.5,diesel,1,no,non-veg,medium,medium,low,7,medium,low,yes,no,low,high,low,3,medium,289,463.84
+218,5,15,24,no,car,7.3,diesel,4,no,non-veg,medium,medium,medium,7,low,low,no,yes,medium,high,medium,9,low,179,392.34
+277,9,6,24,no,bike,17.1,petrol,2,yes,non-veg,low,low,low,1,high,medium,yes,no,medium,medium,medium,5,low,162,450.27
+210,5,14,24,no,cycling,43.2,none,1,no,veg,high,high,low,4,high,low,no,no,low,medium,medium,5,high,103,308.58
+117,3,7,24,yes,motorbike,7.7,hybrid,3,no,veg,medium,high,high,1,medium,low,yes,yes,medium,high,medium,8,high,211,209.78
+82,2,5,24,yes,public transport,4.1,petrol,0,no,veg,medium,low,high,4,medium,high,yes,no,high,high,medium,3,low,216,201.34
+191,3,5,24,yes,car,24.2,petrol,1,no,non-veg,low,low,medium,5,high,medium,no,no,medium,high,medium,4,low,80,327.6
+70,0,5,24,no,public transport,15.1,petrol,1,no,veg,medium,high,medium,4,medium,medium,no,no,high,medium,medium,4,medium,195,317.44
+97,3,3,24,no,public transport,28.2,petrol,5,no,veg,low,medium,medium,2,medium,high,yes,yes,low,high,medium,2,low,242,360.68
+197,0,5,24,yes,motorbike,40.2,petrol,7,yes,non-veg,low,medium,high,3,medium,low,yes,no,low,low,medium,1,medium,281,544.87
+297,11,12,24,no,cycling,6.9,diesel,4,no,veg,medium,medium,high,6,medium,medium,yes,yes,low,low,low,7,high,219,424.27
+177,0,2,24,no,car,29.0,petrol,2,yes,non-veg,medium,low,high,3,low,medium,no,yes,low,low,high,9,low,225,368.21
+185,9,13,24,no,car,25.3,petrol,2,no,veg,medium,medium,high,0,high,high,no,no,low,low,medium,8,low,285,437.09
+184,5,7,24,no,public transport,7.2,none,6,yes,non-veg,low,medium,low,2,medium,high,no,no,low,high,low,9,high,89,366.43
+244,4,2,24,yes,public transport,31.2,EV,0,yes,veg,medium,low,medium,3,low,high,no,no,medium,high,medium,10,low,281,342.84
+194,10,11,24,no,car,13.7,none,6,no,non-veg,low,medium,medium,5,high,high,no,no,medium,high,high,8,high,225,460.94
+177,3,7,24,no,car,24.4,petrol,3,no,non-veg,high,high,medium,4,medium,low,yes,no,high,medium,low,4,medium,231,397.64
+82,12,2,24,no,car,4.1,petrol,0,yes,veg,medium,medium,high,4,low,low,yes,no,low,medium,medium,10,high,208,291.02
+225,10,7,24,no,car,23.0,diesel,1,yes,veg,medium,low,medium,1,medium,medium,no,no,medium,high,medium,8,low,158,416.46
+253,2,11,24,no,public transport,15.3,petrol,7,no,veg,medium,medium,low,1,high,low,no,no,low,medium,low,3,low,279,435.34
+236,0,9,24,no,motorbike,41.1,petrol,1,no,non-veg,low,high,medium,7,high,high,no,no,medium,high,high,1,medium,178,453.25
+164,5,12,24,yes,car,2.8,EV,2,no,non-veg,high,high,high,4,high,medium,no,no,low,medium,medium,2,medium,289,304.25
+263,1,3,24,no,bike,20.9,diesel,3,yes,veg,low,medium,low,7,high,low,no,yes,high,medium,low,0,low,223,435.84
+168,7,3,24,no,car,22.9,diesel,4,no,non-veg,medium,low,medium,5,low,high,no,no,high,medium,high,4,high,292,453.73
+71,9,15,24,no,car,36.3,diesel,3,yes,veg,medium,high,medium,4,medium,low,yes,no,medium,high,medium,0,high,222,396.68
+287,4,14,24,yes,motorbike,28.7,diesel,1,yes,non-veg,low,medium,low,1,high,medium,yes,no,low,low,high,10,medium,269,434.74
+207,6,13,24,yes,cycling,33.4,petrol,4,no,non-veg,high,low,medium,3,medium,medium,no,no,medium,medium,medium,0,low,212,441.61
+87,9,5,24,yes,public transport,38.9,petrol,3,no,veg,medium,medium,high,7,medium,medium,no,yes,high,high,high,10,medium,124,356.45
+279,11,12,24,no,car,43.1,petrol,7,no,veg,low,medium,medium,7,medium,medium,yes,no,low,medium,high,10,medium,197,645.32
+158,1,4,24,no,walking,15.7,petrol,7,no,veg,low,medium,high,0,medium,low,yes,no,medium,high,low,6,medium,131,348.65
+100,12,5,24,yes,public transport,26.9,none,3,no,veg,low,low,low,1,high,medium,yes,yes,high,medium,high,1,high,278,315.24
+231,7,14,24,no,public transport,42.0,diesel,4,no,veg,high,medium,low,5,medium,high,yes,no,high,medium,medium,7,low,191,540.27
+57,1,13,24,no,bike,49.5,EV,1,no,veg,medium,high,high,7,medium,high,no,no,high,high,low,5,low,214,310.53
+76,3,8,24,no,bike,44.5,petrol,3,no,veg,low,high,medium,3,high,medium,yes,no,high,medium,medium,3,low,234,407.16
+76,0,14,24,no,car,18.6,petrol,4,no,veg,low,high,medium,3,medium,medium,no,no,high,medium,low,8,medium,296,366.48
+275,4,12,24,no,car,9.8,petrol,5,no,veg,medium,high,high,3,low,high,yes,no,medium,medium,high,9,medium,293,420.74
+70,8,2,24,no,car,24.5,petrol,7,no,veg,medium,low,medium,2,medium,high,no,no,medium,low,medium,7,low,191,413.79
+79,0,7,24,yes,car,37.1,petrol,5,no,veg,medium,medium,high,2,high,low,yes,no,high,medium,high,9,low,92,304.06
+146,8,4,24,no,bike,24.6,hybrid,1,no,non-veg,medium,medium,low,6,high,medium,no,no,medium,low,low,2,low,96,375.23
+77,10,12,24,no,public transport,24.2,EV,4,no,non-veg,low,high,low,3,high,high,no,no,high,high,medium,2,low,123,402.23
+160,7,11,24,no,bike,41.9,diesel,5,no,veg,medium,low,low,7,high,medium,no,no,low,high,low,3,medium,220,559.5
+241,5,8,24,no,car,18.1,diesel,4,yes,veg,high,high,high,5,low,low,yes,no,medium,low,medium,8,low,297,424.05
+274,6,11,24,no,cycling,43.0,none,3,no,non-veg,low,medium,low,4,high,medium,yes,no,low,medium,high,8,low,152,502.31
+246,2,3,24,yes,cycling,20.3,petrol,1,no,non-veg,medium,high,high,5,high,low,yes,no,low,medium,high,4,high,84,333.57
+110,0,15,24,no,public transport,16.4,petrol,5,yes,veg,medium,low,high,2,low,medium,yes,no,low,low,high,8,medium,112,264.8
+97,4,3,24,yes,cycling,22.7,petrol,6,no,veg,medium,low,medium,1,low,medium,no,no,high,low,high,5,medium,211,312.65
+196,11,14,24,yes,motorbike,38.1,hybrid,3,no,veg,low,high,medium,7,high,high,no,yes,low,medium,low,7,low,299,480.96
+53,11,5,24,no,cycling,6.3,none,7,no,veg,high,low,medium,6,high,medium,no,yes,high,medium,medium,10,low,233,336.73
+84,1,2,24,no,car,9.8,petrol,6,no,veg,medium,high,medium,2,high,low,no,yes,medium,medium,medium,7,medium,147,290.39
+241,4,4,24,yes,bike,47.6,hybrid,6,no,veg,medium,low,medium,4,high,low,yes,yes,low,medium,medium,9,low,95,507.32
+98,7,14,24,no,car,8.8,hybrid,0,yes,non-veg,medium,medium,medium,0,medium,high,yes,no,low,high,low,6,low,229,288.37
+66,10,10,24,no,car,28.4,petrol,0,no,veg,low,medium,high,6,medium,low,yes,yes,medium,high,medium,3,high,115,231.35
+221,8,8,24,yes,car,29.0,petrol,1,yes,veg,low,medium,high,2,medium,medium,no,no,high,medium,medium,3,high,181,361.46
+269,1,8,24,no,motorbike,24.5,diesel,5,yes,veg,high,medium,high,5,low,low,no,yes,high,high,medium,5,low,265,474.54
+207,11,14,24,no,public transport,32.2,none,5,yes,veg,low,medium,high,6,high,high,yes,no,high,medium,high,8,low,262,518.01
+270,2,14,24,no,motorbike,11.5,petrol,5,no,veg,medium,low,medium,7,medium,medium,yes,no,high,high,medium,6,high,242,427.18
+95,2,12,24,yes,car,27.6,hybrid,4,no,veg,medium,low,medium,5,medium,medium,no,yes,medium,medium,low,4,low,104,320.93
+166,0,5,24,no,public transport,18.6,petrol,3,yes,non-veg,medium,medium,high,3,medium,medium,no,no,high,high,low,4,medium,151,377.88
+55,7,3,24,no,motorbike,33.1,EV,5,yes,veg,medium,medium,medium,3,medium,high,no,yes,high,medium,high,7,high,160,372.66
+148,5,15,24,no,bike,7.1,diesel,3,no,non-veg,medium,high,high,3,low,medium,yes,no,high,low,high,5,high,140,357.4
+173,11,5,24,yes,public transport,28.5,diesel,1,yes,non-veg,low,medium,medium,6,low,high,yes,no,low,medium,medium,0,medium,97,355.74
+282,12,7,24,no,car,9.3,hybrid,6,yes,veg,medium,medium,medium,0,low,high,no,no,high,medium,medium,0,low,137,422.8
+86,7,12,24,yes,car,13.9,hybrid,5,yes,veg,medium,medium,high,4,low,high,no,yes,medium,medium,high,8,low,155,290.33
+73,10,12,24,no,walking,10.9,hybrid,1,no,veg,medium,low,high,7,high,medium,yes,no,high,medium,medium,7,high,200,298.18
+142,8,4,24,yes,car,9.1,petrol,5,no,non-veg,low,medium,low,6,low,high,no,no,low,high,high,5,high,136,357.23
+290,4,2,24,no,bike,41.3,EV,0,no,non-veg,medium,high,high,1,low,low,no,no,medium,medium,high,0,medium,176,356.24
+95,11,15,24,no,walking,14.3,petrol,2,no,non-veg,low,high,medium,7,medium,medium,yes,no,low,medium,medium,1,medium,294,389.66
+230,2,13,24,no,public transport,46.4,diesel,1,no,veg,low,medium,low,5,medium,high,yes,no,low,low,medium,9,medium,142,403.86
+144,4,9,24,yes,car,48.5,diesel,5,no,non-veg,low,medium,high,5,low,low,yes,no,low,high,low,2,medium,91,421.98
+148,4,13,24,no,car,28.6,diesel,7,no,veg,high,high,medium,6,high,low,yes,yes,high,high,low,9,high,90,442.27
+237,4,14,24,no,car,7.2,diesel,2,no,veg,low,medium,medium,6,high,medium,no,yes,low,high,high,2,medium,220,363.84
+274,2,6,24,no,motorbike,18.7,none,1,no,veg,low,low,medium,4,low,medium,yes,no,medium,medium,high,1,medium,242,332.26
+165,10,6,24,no,bike,39.9,petrol,7,yes,veg,low,low,medium,0,low,medium,no,yes,low,medium,high,1,low,106,515.81
+240,9,12,24,no,car,18.4,EV,7,no,non-veg,low,medium,medium,6,high,high,no,yes,medium,low,medium,5,medium,296,506.71
+262,3,5,24,no,cycling,4.4,petrol,4,no,veg,medium,high,medium,3,high,high,yes,yes,low,medium,low,6,medium,183,398.0
+209,8,7,24,no,motorbike,27.8,petrol,7,no,veg,low,medium,low,4,medium,medium,yes,no,low,low,low,3,low,146,465.58
+264,12,4,24,no,car,42.3,petrol,5,no,veg,low,low,high,1,low,low,no,no,medium,medium,medium,0,high,168,568.91
+210,9,10,24,no,motorbike,39.8,none,4,no,non-veg,medium,low,medium,3,medium,high,no,no,medium,medium,medium,5,medium,124,496.33
+116,8,6,24,no,public transport,8.8,hybrid,0,yes,non-veg,medium,high,high,1,medium,low,no,yes,low,medium,medium,6,high,281,309.64
+177,1,4,24,no,car,33.6,none,5,no,veg,high,high,medium,2,low,low,yes,no,low,medium,low,3,low,160,342.24
+67,7,12,24,yes,car,11.0,none,6,no,veg,medium,medium,medium,1,medium,low,yes,no,low,high,high,5,medium,146,203.75
+74,7,2,24,no,public transport,10.9,petrol,7,no,veg,low,medium,medium,3,medium,medium,no,no,high,low,medium,8,low,229,334.35
+283,6,11,24,no,bike,43.7,petrol,0,no,non-veg,medium,low,medium,2,medium,low,no,no,medium,high,high,3,high,181,428.94
+272,7,13,24,no,motorbike,12.5,EV,2,no,veg,low,high,medium,3,high,low,yes,no,medium,low,medium,9,low,285,383.23
+103,2,7,24,yes,bike,13.2,diesel,1,yes,veg,medium,high,medium,5,high,medium,no,no,low,low,low,3,medium,170,256.86
+107,12,3,24,no,car,0.0,diesel,7,no,veg,medium,low,medium,3,medium,low,yes,yes,medium,low,high,9,medium,121,325.06
+116,5,14,24,no,car,43.5,petrol,3,yes,veg,low,high,low,2,high,medium,no,yes,low,high,high,4,low,99,399.73
+153,0,4,24,no,bike,39.6,diesel,0,no,non-veg,medium,low,medium,1,low,high,no,yes,low,medium,medium,2,high,127,263.06
+223,6,2,24,yes,car,31.4,diesel,3,no,veg,high,low,low,5,high,high,yes,no,medium,high,medium,9,high,97,398.79
+73,0,10,24,no,car,37.5,petrol,7,no,veg,high,low,low,0,low,low,no,yes,medium,medium,low,1,low,207,395.18
+163,8,9,24,no,public transport,7.6,diesel,3,no,veg,medium,low,high,0,low,low,yes,no,low,low,medium,8,low,156,338.66
+81,0,13,24,no,cycling,22.9,diesel,7,no,veg,medium,medium,medium,7,medium,high,yes,yes,medium,high,high,0,low,277,356.47
+224,0,3,24,no,public transport,17.6,diesel,1,no,non-veg,low,medium,medium,0,medium,low,yes,no,high,low,low,4,low,281,375.64
+135,6,13,24,no,walking,4.7,petrol,2,no,veg,low,medium,medium,0,high,high,yes,no,medium,high,low,4,high,300,322.83
+200,1,12,24,no,car,24.3,EV,1,no,non-veg,medium,medium,high,4,medium,low,yes,no,medium,low,high,7,high,85,338.75
+243,4,9,24,yes,cycling,46.0,petrol,5,no,non-veg,medium,low,medium,0,low,high,no,no,high,medium,low,5,low,118,514.75
+176,7,13,24,no,car,2.0,petrol,0,no,veg,high,low,high,2,medium,medium,no,yes,high,high,medium,5,medium,90,286.35
+204,7,15,24,no,cycling,14.6,hybrid,3,yes,veg,medium,medium,medium,6,medium,medium,yes,no,medium,high,medium,5,medium,191,378.43
+283,2,10,24,yes,cycling,10.4,diesel,1,no,veg,medium,medium,high,0,medium,high,no,yes,high,medium,medium,3,low,232,374.81
+179,6,2,24,yes,public transport,11.9,petrol,7,no,non-veg,medium,low,high,3,medium,medium,no,no,low,high,medium,0,low,187,380.98
+267,2,14,24,no,cycling,45.4,EV,1,no,veg,high,high,high,6,high,medium,no,no,medium,low,low,2,low,173,362.33
+66,5,6,24,no,motorbike,23.4,diesel,1,yes,veg,medium,high,low,0,high,medium,no,yes,low,high,low,9,medium,134,286.32
+153,5,9,24,no,car,23.3,hybrid,0,no,veg,medium,high,low,6,high,high,yes,yes,low,medium,high,10,medium,163,271.93
+210,2,12,24,no,bike,38.0,EV,2,no,non-veg,medium,medium,low,1,low,low,yes,no,medium,low,high,5,medium,137,354.83
+186,6,15,24,no,motorbike,7.7,diesel,6,no,veg,high,low,low,2,high,low,no,no,low,medium,medium,4,low,116,392.32
+92,2,3,24,no,car,24.4,diesel,1,no,veg,low,medium,high,2,medium,medium,yes,no,medium,low,medium,9,high,95,267.22
+295,7,5,24,yes,motorbike,21.5,petrol,0,no,veg,high,low,low,7,medium,low,yes,no,medium,medium,low,0,medium,300,372.12
+225,9,8,24,no,cycling,29.8,petrol,3,no,veg,medium,medium,low,6,medium,medium,yes,no,medium,low,low,4,high,149,456.51
+88,3,4,24,no,car,50.0,diesel,7,yes,non-veg,medium,low,low,7,high,low,yes,yes,low,medium,high,1,medium,172,603.4
+270,12,14,24,yes,public transport,38.5,diesel,5,no,veg,medium,high,low,5,high,medium,yes,no,low,high,medium,0,high,280,577.28
+219,0,13,24,yes,walking,19.9,diesel,6,no,non-veg,medium,low,low,4,high,low,yes,yes,medium,low,medium,3,high,244,390.36
+296,3,6,24,no,cycling,41.4,petrol,4,yes,non-veg,low,high,high,3,high,medium,yes,no,high,medium,low,5,medium,260,533.48
+75,6,9,24,no,cycling,8.5,petrol,6,no,veg,high,high,medium,6,high,low,no,no,low,medium,low,6,low,294,385.27
+148,10,13,24,no,motorbike,1.5,diesel,7,yes,non-veg,medium,medium,low,2,high,low,no,yes,low,high,medium,8,high,223,413.69
+99,3,11,24,no,cycling,10.2,petrol,6,no,veg,medium,high,medium,7,medium,low,yes,no,high,medium,high,4,medium,97,347.47
+202,12,4,24,no,public transport,17.0,EV,7,no,veg,low,medium,medium,1,low,high,yes,no,low,medium,high,7,high,226,388.83
+201,5,5,24,no,car,25.5,petrol,0,no,non-veg,medium,high,low,0,medium,low,yes,no,high,medium,high,7,medium,251,390.58
+62,8,15,24,no,bike,30.8,diesel,4,yes,veg,medium,medium,medium,2,low,high,yes,yes,medium,low,high,10,medium,209,372.14
+109,0,10,24,no,public transport,45.5,none,1,yes,non-veg,medium,high,high,1,medium,low,yes,yes,medium,low,high,8,low,265,266.2
+299,12,15,24,yes,car,25.5,petrol,1,no,veg,medium,medium,high,0,medium,low,yes,no,medium,medium,medium,2,low,217,406.5
+184,4,15,24,no,motorbike,25.1,diesel,6,no,non-veg,medium,high,high,4,medium,medium,no,no,low,low,low,2,high,283,497.02
+106,10,8,24,no,public transport,2.5,petrol,0,no,veg,high,medium,low,2,high,medium,no,no,medium,medium,high,8,low,125,328.16
+85,6,2,24,no,car,1.7,diesel,4,no,veg,medium,medium,high,7,high,high,yes,yes,high,medium,low,6,low,289,281.57
+222,0,15,24,no,motorbike,27.6,diesel,1,yes,veg,high,high,high,2,low,high,yes,no,high,medium,low,3,medium,98,313.91
+69,3,13,24,no,public transport,21.9,diesel,3,no,non-veg,low,high,high,6,medium,high,no,no,medium,low,low,0,medium,117,378.22
+114,5,5,24,yes,bike,42.0,diesel,2,no,non-veg,medium,medium,low,6,medium,medium,no,no,high,high,medium,6,low,116,409.56
+57,1,5,24,no,car,8.0,hybrid,2,no,veg,medium,low,high,1,medium,medium,no,no,low,high,medium,9,low,298,234.77
+287,9,10,24,no,car,1.2,petrol,1,no,non-veg,medium,medium,high,7,high,medium,no,no,medium,low,low,5,medium,191,498.27
+193,4,7,24,yes,bike,22.5,petrol,4,no,veg,high,high,high,5,medium,high,yes,no,medium,medium,medium,2,low,285,359.57
+191,10,10,24,yes,cycling,11.9,hybrid,5,no,veg,low,high,low,6,medium,medium,yes,no,high,medium,high,4,medium,124,399.42
+253,9,13,24,no,car,2.5,diesel,1,yes,non-veg,low,high,high,3,high,medium,no,no,medium,low,medium,2,low,196,423.5
+164,0,7,24,yes,motorbike,36.2,hybrid,5,no,non-veg,high,low,high,4,high,low,yes,no,medium,medium,high,7,high,241,443.85
+264,5,7,24,no,car,5.6,diesel,5,no,non-veg,low,medium,medium,3,low,low,no,no,high,low,low,4,high,209,476.13
+192,5,6,24,yes,car,30.4,hybrid,7,yes,non-veg,medium,medium,medium,2,high,high,no,no,medium,high,low,9,medium,123,495.7
+141,12,6,24,no,public transport,14.1,diesel,7,no,veg,medium,high,high,3,medium,medium,no,yes,low,high,medium,9,low,176,431.42
+147,3,3,24,yes,public transport,8.7,EV,4,yes,non-veg,high,low,medium,0,low,medium,yes,yes,medium,medium,medium,5,medium,162,261.59
+115,12,9,24,no,car,19.0,none,5,no,veg,low,high,medium,4,low,low,no,yes,medium,medium,medium,1,medium,203,298.49
+81,7,9,24,no,bike,40.1,diesel,3,no,veg,low,medium,medium,3,medium,high,yes,yes,medium,high,high,7,low,203,389.98
+264,3,12,24,no,car,19.6,petrol,4,no,veg,medium,low,high,0,medium,low,yes,yes,high,high,high,8,high,106,383.56
+240,7,14,24,yes,bike,37.5,petrol,1,yes,veg,high,medium,low,1,low,high,yes,no,medium,high,high,2,medium,127,361.24
+135,12,2,24,no,public transport,6.3,petrol,6,no,veg,medium,low,medium,3,medium,low,no,no,medium,low,medium,5,high,173,340.29
+100,7,9,24,no,car,38.6,petrol,3,no,veg,medium,medium,medium,4,high,high,no,no,medium,low,low,5,low,86,344.1
+202,4,6,24,no,car,11.8,petrol,0,no,veg,medium,low,high,0,low,high,yes,yes,low,medium,medium,1,low,234,247.14
+235,12,3,24,yes,bike,33.9,diesel,2,no,veg,high,low,medium,3,low,low,yes,yes,low,medium,low,9,high,164,362.76
+112,3,15,24,yes,walking,28.3,diesel,1,yes,veg,high,high,high,1,high,medium,no,no,high,low,low,7,medium,278,307.31
+239,11,3,24,no,cycling,46.5,diesel,1,no,veg,high,low,high,3,low,medium,no,no,medium,low,low,4,medium,191,402.43
+174,12,15,24,no,car,19.4,diesel,1,no,veg,low,low,low,0,high,low,no,no,low,high,medium,10,medium,168,356.36
+199,1,7,24,no,public transport,3.3,petrol,3,no,non-veg,low,medium,medium,3,medium,high,no,no,low,high,low,10,low,207,383.82
+107,10,12,24,no,bike,1.0,petrol,0,yes,non-veg,medium,medium,low,4,medium,medium,yes,no,medium,medium,low,7,medium,97,327.24
+107,2,14,24,no,bike,41.3,petrol,6,yes,non-veg,high,high,medium,2,low,medium,no,no,high,high,medium,7,low,112,507.98
+135,2,10,24,yes,public transport,26.2,diesel,4,yes,veg,low,medium,medium,7,low,low,yes,no,high,medium,medium,2,medium,240,352.58
+98,3,2,24,no,walking,38.8,petrol,7,no,non-veg,low,high,high,7,low,medium,no,no,low,high,high,4,medium,175,539.78
+229,3,13,24,yes,cycling,11.7,petrol,0,no,veg,high,medium,high,0,low,high,no,no,high,medium,medium,6,high,201,282.96
+219,9,7,24,no,motorbike,17.3,diesel,3,no,veg,low,low,low,0,medium,medium,yes,no,medium,low,low,4,medium,104,353.7
+119,10,10,24,no,bike,1.5,hybrid,1,no,veg,medium,low,low,0,low,high,yes,no,medium,medium,low,5,low,221,264.08
+64,10,9,24,no,public transport,48.1,petrol,2,no,non-veg,medium,medium,medium,0,medium,high,no,yes,medium,medium,low,1,medium,245,369.62
+103,4,12,24,yes,car,33.4,diesel,1,no,veg,medium,medium,medium,3,medium,low,yes,no,low,medium,high,7,low,245,249.66
+284,3,7,24,yes,motorbike,46.7,EV,4,no,veg,high,high,low,4,low,low,yes,no,high,low,high,4,low,83,464.9
+237,10,4,24,yes,bike,13.3,hybrid,5,yes,veg,medium,medium,high,7,low,high,no,no,low,high,low,5,low,187,376.36
+150,9,9,24,yes,public transport,30.6,none,2,no,non-veg,medium,medium,high,1,low,medium,yes,no,low,low,medium,0,medium,269,269.92
+274,7,10,24,yes,car,33.9,petrol,1,no,non-veg,medium,low,medium,7,low,low,no,no,high,low,high,9,low,161,451.54
+57,5,2,24,no,car,15.9,petrol,6,yes,veg,medium,low,high,4,high,low,yes,no,medium,medium,medium,1,medium,89,276.0
+102,5,13,24,yes,walking,42.4,hybrid,2,no,veg,medium,medium,medium,0,medium,medium,no,no,high,medium,high,10,high,114,323.87
+109,7,10,24,yes,car,47.4,diesel,5,no,veg,low,medium,high,5,high,high,yes,yes,medium,medium,low,3,medium,178,449.05
+285,6,15,24,no,motorbike,44.2,diesel,7,no,non-veg,low,medium,medium,3,medium,low,yes,no,medium,high,low,10,low,183,704.53
+157,9,7,24,no,car,37.0,EV,0,no,veg,low,low,low,5,medium,low,no,yes,high,medium,high,8,low,102,306.56
+54,10,7,24,no,car,13.9,EV,3,no,non-veg,low,medium,high,3,medium,high,no,yes,low,medium,medium,5,medium,296,332.03
+152,11,13,24,yes,car,14.1,none,7,no,veg,medium,high,medium,0,high,high,yes,no,high,high,medium,7,high,144,316.76
+245,9,5,24,no,car,48.2,none,1,no,non-veg,high,low,high,3,low,medium,yes,yes,low,low,medium,1,low,161,360.65
+55,12,2,24,yes,walking,0.5,EV,4,no,veg,high,medium,medium,0,low,high,no,no,high,medium,medium,9,high,286,245.7
+158,7,11,24,yes,car,35.8,petrol,0,no,veg,high,high,low,4,medium,medium,no,yes,low,high,high,4,medium,232,350.6
+273,1,9,24,no,cycling,35.3,hybrid,7,no,veg,medium,medium,low,6,medium,high,no,yes,medium,low,low,0,medium,260,565.98
+165,8,3,24,yes,motorbike,31.1,petrol,1,no,veg,medium,medium,medium,2,medium,medium,no,no,high,medium,medium,3,high,291,350.13
+143,0,13,24,no,bike,49.5,petrol,0,no,veg,medium,low,medium,3,medium,low,no,no,medium,high,high,9,medium,96,285.43
+96,7,2,24,no,motorbike,15.6,hybrid,7,no,non-veg,low,medium,medium,0,medium,high,yes,no,high,medium,medium,0,high,264,401.44
+148,11,3,24,no,motorbike,17.0,petrol,4,yes,veg,low,low,medium,5,medium,medium,yes,no,high,medium,medium,10,low,282,372.4
+104,10,2,24,no,public transport,3.9,petrol,1,yes,non-veg,medium,high,medium,0,medium,high,no,no,high,high,high,10,medium,284,402.12
+217,11,2,24,yes,car,22.1,petrol,5,yes,non-veg,high,high,high,5,high,medium,yes,no,high,low,high,8,medium,296,551.83
+101,11,10,24,no,bike,13.1,hybrid,5,no,veg,low,high,medium,7,high,high,yes,no,medium,low,medium,1,low,227,369.3
+193,3,14,24,no,walking,17.2,diesel,4,yes,non-veg,low,high,high,3,medium,high,yes,no,low,high,medium,6,medium,207,402.49
+62,3,15,24,no,cycling,41.7,EV,2,yes,non-veg,high,medium,medium,1,medium,low,yes,no,low,high,high,2,low,232,306.61
+163,4,2,24,no,walking,46.8,petrol,4,no,veg,low,medium,medium,5,high,high,yes,yes,low,medium,high,1,low,249,424.83
+173,7,14,24,yes,bike,9.3,hybrid,2,no,non-veg,high,high,low,0,medium,medium,yes,no,low,medium,high,3,low,252,322.25
+155,4,5,24,no,public transport,18.6,hybrid,1,no,veg,high,high,medium,3,medium,high,no,no,medium,high,medium,6,medium,110,321.56
+207,7,11,24,yes,bike,46.4,petrol,7,yes,veg,high,medium,low,0,high,medium,yes,no,low,high,medium,6,high,144,571.04
+196,9,7,24,no,bike,3.1,diesel,2,no,non-veg,medium,high,medium,1,medium,high,yes,no,low,low,medium,8,medium,259,416.95
+194,0,8,24,no,car,4.6,petrol,1,no,veg,medium,medium,low,2,low,medium,yes,no,low,low,high,2,medium,159,288.56
+169,11,3,24,yes,motorbike,8.1,none,1,no,veg,medium,medium,medium,6,high,low,no,no,high,medium,high,6,low,171,305.21
+112,9,7,24,no,car,29.8,diesel,6,no,veg,medium,medium,high,6,low,low,yes,no,medium,high,low,5,high,228,448.32
+68,8,8,24,yes,car,7.5,none,3,no,non-veg,medium,low,medium,1,high,medium,no,yes,medium,high,medium,9,medium,109,235.59
+141,5,11,24,no,walking,48.4,petrol,1,yes,non-veg,low,low,low,4,high,high,no,yes,high,high,medium,6,medium,202,398.74
+107,2,15,24,no,car,22.3,hybrid,2,yes,veg,medium,low,low,3,high,medium,yes,no,low,high,high,6,medium,210,274.79
+232,12,11,24,no,car,25.1,hybrid,3,yes,non-veg,medium,medium,high,1,low,medium,yes,no,high,medium,medium,9,low,149,460.23
+139,7,3,24,no,car,12.3,EV,3,no,non-veg,high,medium,low,2,medium,low,yes,yes,medium,medium,medium,4,medium,250,350.98
+278,8,3,24,no,cycling,23.5,none,1,no,veg,high,medium,medium,0,medium,medium,no,yes,low,high,low,8,high,108,368.34
+267,5,11,24,yes,motorbike,33.1,petrol,4,no,veg,medium,high,medium,3,medium,low,no,no,medium,high,medium,6,low,82,435.42
+166,10,8,24,yes,bike,37.6,petrol,4,yes,non-veg,low,medium,medium,7,low,high,no,no,high,medium,low,6,medium,265,506.45
+111,6,13,24,yes,public transport,37.7,EV,5,no,non-veg,high,medium,medium,5,medium,high,yes,no,medium,low,high,2,high,240,389.74
+72,0,2,24,yes,public transport,28.9,EV,3,no,non-veg,medium,low,high,1,medium,medium,no,no,high,high,high,0,low,154,248.04
+176,4,9,24,no,car,45.2,diesel,1,no,veg,high,low,low,7,low,low,yes,yes,low,medium,medium,4,high,124,300.33
+186,4,12,24,no,public transport,40.9,petrol,6,no,veg,high,high,low,7,medium,low,yes,no,low,medium,medium,7,high,148,529.39
+189,9,14,24,no,public transport,37.9,diesel,4,yes,veg,low,medium,low,2,high,medium,no,yes,low,medium,high,4,medium,239,501.86
+294,3,4,24,yes,public transport,2.8,petrol,6,no,veg,high,high,low,7,high,medium,no,yes,low,medium,low,9,low,190,411.92
+178,5,12,24,no,car,0.3,diesel,1,no,veg,low,low,low,1,high,high,yes,no,low,low,low,2,low,289,322.69
+107,6,7,24,no,walking,10.6,diesel,1,yes,non-veg,medium,medium,medium,4,medium,low,yes,no,high,high,high,8,low,163,339.32
+171,8,10,24,yes,motorbike,33.2,EV,7,yes,veg,medium,low,medium,6,high,high,yes,yes,low,low,high,1,high,131,436.38
+50,0,7,24,no,car,20.6,petrol,3,no,non-veg,low,low,medium,6,high,medium,yes,yes,medium,low,high,2,high,271,318.71
+288,5,10,24,no,bike,20.1,diesel,7,no,veg,high,low,medium,3,low,medium,yes,no,medium,medium,low,3,medium,195,462.11
+83,6,8,24,yes,car,44.2,petrol,6,no,veg,low,low,high,0,low,medium,no,no,high,high,low,9,low,182,441.86
+145,2,10,24,no,car,44.8,petrol,7,no,veg,low,medium,medium,2,medium,low,no,yes,high,high,low,0,low,247,523.13
+175,7,3,24,no,public transport,45.5,hybrid,5,no,veg,medium,low,low,1,medium,medium,no,no,high,high,low,10,medium,299,518.96
+167,4,13,24,yes,car,15.7,none,3,no,veg,high,high,medium,3,medium,high,no,yes,high,high,high,3,medium,220,314.2
+97,8,9,24,no,bike,34.6,petrol,0,no,non-veg,high,medium,low,1,medium,medium,no,no,high,low,low,3,high,297,366.04
+138,4,9,24,no,motorbike,13.6,hybrid,7,no,non-veg,high,low,low,3,high,high,no,no,high,low,high,8,medium,159,405.24
+281,8,3,24,no,car,9.5,hybrid,6,yes,veg,medium,low,medium,6,medium,medium,no,no,high,medium,low,7,high,296,451.76
+286,9,13,24,no,cycling,9.2,hybrid,4,no,veg,medium,medium,high,7,low,low,yes,no,low,low,medium,1,medium,281,382.51
+166,3,15,24,no,car,17.1,petrol,4,no,non-veg,low,low,high,4,high,medium,no,no,medium,high,high,6,medium,108,413.12
+178,8,5,24,no,car,21.5,none,4,no,veg,low,high,low,1,medium,medium,no,no,medium,medium,low,5,medium,270,364.96
+65,4,15,24,no,car,41.5,petrol,2,no,veg,medium,high,high,4,high,medium,no,yes,medium,high,medium,6,high,291,380.16
+238,9,12,24,yes,car,6.0,petrol,1,no,veg,medium,low,high,5,low,low,no,yes,low,low,medium,10,medium,233,366.56
+280,8,8,24,no,car,36.7,petrol,3,no,non-veg,medium,medium,medium,5,high,medium,yes,no,medium,medium,low,3,low,181,526.77
+241,2,12,24,no,public transport,26.6,diesel,4,no,veg,high,low,high,7,low,low,no,yes,high,medium,medium,4,low,138,441.51
+240,3,5,24,no,cycling,14.4,petrol,0,no,veg,medium,medium,medium,6,low,low,yes,no,low,low,medium,5,low,256,338.38
+118,8,5,24,yes,car,24.6,petrol,4,no,non-veg,low,medium,low,2,low,medium,no,no,high,medium,medium,8,medium,260,432.82
+71,9,7,24,no,public transport,15.0,petrol,5,no,veg,low,low,medium,4,high,medium,yes,no,high,medium,high,1,low,295,327.6
+142,10,11,24,yes,public transport,29.8,hybrid,1,no,veg,high,low,medium,3,high,high,yes,no,high,medium,medium,10,low,238,354.45
+296,5,7,24,yes,public transport,21.7,hybrid,6,no,veg,high,medium,medium,2,medium,medium,yes,no,high,medium,low,8,medium,91,417.21
+244,1,11,24,yes,bike,8.2,petrol,1,yes,non-veg,high,medium,medium,1,high,high,no,no,high,low,medium,9,low,265,398.38
+125,6,4,24,no,car,5.8,hybrid,7,no,veg,low,low,high,1,medium,medium,yes,yes,medium,medium,low,0,high,243,304.82
+203,1,10,24,no,car,27.3,hybrid,6,yes,non-veg,high,medium,high,3,medium,high,no,no,low,medium,medium,3,medium,89,441.24
+193,10,13,24,no,public transport,45.1,hybrid,6,no,non-veg,low,medium,high,0,high,low,yes,yes,medium,low,medium,4,medium,213,572.67
+228,1,11,24,yes,public transport,17.2,petrol,7,no,veg,low,high,high,7,low,high,no,yes,high,medium,low,8,low,214,430.21
+278,10,15,24,no,car,36.7,EV,3,no,non-veg,high,low,high,0,medium,medium,no,no,high,low,high,5,low,110,457.22
+135,0,12,24,no,bike,32.9,none,7,no,veg,low,high,low,7,high,high,yes,yes,high,medium,high,3,medium,170,408.25
+234,10,3,24,no,walking,46.6,EV,2,no,veg,medium,medium,low,1,high,medium,yes,yes,low,low,high,1,high,279,441.48
+78,10,7,24,yes,public transport,41.0,petrol,6,no,veg,low,low,medium,7,high,low,no,yes,medium,medium,medium,4,medium,82,456.58
+255,11,13,24,no,cycling,28.3,diesel,6,yes,veg,medium,medium,high,6,high,medium,no,no,medium,medium,medium,7,low,183,577.1
+269,10,8,24,no,public transport,32.9,diesel,7,no,veg,high,medium,medium,6,low,low,no,no,low,medium,high,7,medium,254,614.73
+118,2,13,24,no,bike,44.9,diesel,3,yes,veg,medium,high,high,3,high,medium,yes,yes,low,high,medium,5,low,205,379.96
+96,5,14,24,yes,motorbike,20.0,petrol,4,no,veg,medium,low,low,0,medium,low,yes,no,low,medium,high,10,high,292,320.3
+290,7,10,24,yes,public transport,16.3,petrol,5,no,non-veg,low,medium,low,4,high,medium,no,yes,high,medium,low,0,high,80,460.73
+143,8,14,24,no,car,0.5,hybrid,0,no,veg,medium,medium,high,1,medium,high,yes,no,low,high,low,7,medium,252,307.58
+287,6,4,24,no,motorbike,41.3,hybrid,3,yes,non-veg,medium,high,low,5,medium,medium,yes,no,low,medium,high,3,medium,261,511.18
+239,3,11,24,no,public transport,40.0,petrol,2,yes,veg,low,medium,medium,4,medium,high,yes,no,high,high,high,1,high,257,403.79
+293,5,4,24,no,car,5.2,none,3,no,veg,medium,high,low,3,medium,medium,no,no,medium,medium,high,0,medium,286,417.34
+246,4,8,24,yes,public transport,28.8,petrol,1,no,veg,low,high,medium,5,low,medium,no,no,low,medium,high,6,medium,214,414.69
+253,7,15,24,no,motorbike,23.2,EV,4,no,veg,high,low,high,4,high,high,yes,yes,low,high,low,1,high,270,408.89
+193,0,5,24,no,cycling,5.9,hybrid,4,no,veg,medium,high,medium,0,high,high,yes,no,low,low,low,3,medium,94,283.44
+267,0,14,24,no,car,49.0,hybrid,6,no,non-veg,low,high,medium,7,low,high,yes,yes,low,medium,high,3,medium,168,580.5
+267,12,9,24,no,car,10.7,none,4,yes,non-veg,medium,low,low,6,high,low,yes,no,low,low,low,9,high,274,466.56
+225,10,14,24,no,motorbike,3.4,petrol,4,no,non-veg,medium,medium,high,0,medium,medium,yes,yes,medium,medium,medium,0,medium,237,380.33
+134,5,8,24,yes,car,29.7,hybrid,7,no,veg,high,medium,medium,5,medium,low,no,no,low,low,medium,1,medium,201,411.81
+88,9,6,24,no,public transport,36.9,petrol,4,no,non-veg,high,low,medium,7,low,medium,yes,yes,medium,medium,low,0,low,285,444.11
+149,11,8,24,yes,public transport,1.6,EV,4,no,veg,medium,low,high,7,high,medium,yes,yes,high,high,low,5,low,195,297.84
+82,1,4,24,no,car,32.9,EV,0,yes,veg,high,low,low,7,high,high,no,no,medium,high,medium,2,low,275,256.22
+271,4,13,24,no,motorbike,26.6,EV,2,no,non-veg,medium,low,high,2,medium,high,yes,no,high,medium,high,0,medium,115,346.25
+150,0,3,24,no,motorbike,5.2,petrol,6,yes,non-veg,low,medium,medium,6,medium,medium,no,no,medium,high,high,7,medium,146,375.89
+72,6,7,24,no,bike,8.6,hybrid,7,no,veg,medium,low,medium,1,low,low,yes,no,medium,medium,medium,3,high,212,233.67
+299,0,3,24,no,cycling,28.4,petrol,4,yes,veg,medium,high,low,5,medium,high,yes,no,high,medium,medium,9,medium,104,470.55
+59,3,4,24,no,public transport,14.8,petrol,6,no,veg,medium,high,high,3,low,low,no,yes,low,high,low,6,medium,90,254.92
+295,8,7,24,no,public transport,46.9,EV,2,no,non-veg,high,low,high,1,low,medium,no,yes,low,high,low,9,low,279,506.97
+118,0,6,24,yes,public transport,40.9,diesel,7,no,veg,medium,medium,low,4,medium,low,yes,yes,medium,high,medium,1,high,297,479.93
+149,3,9,24,no,bike,49.2,hybrid,5,no,non-veg,high,medium,medium,6,high,medium,no,no,medium,low,low,5,medium,145,543.4
+83,5,10,24,no,walking,13.0,petrol,4,no,veg,high,high,high,3,medium,high,no,yes,high,medium,low,5,medium,235,338.84
+229,5,12,24,no,public transport,48.5,petrol,6,yes,veg,medium,low,medium,3,low,low,yes,yes,high,high,medium,6,low,139,554.82
+272,11,4,24,no,public transport,21.6,hybrid,3,no,veg,medium,low,high,0,medium,medium,no,yes,medium,medium,medium,0,medium,217,419.38
+187,12,13,24,no,walking,17.4,diesel,7,yes,veg,medium,high,medium,4,high,medium,no,yes,medium,medium,low,0,medium,129,484.13
+299,7,11,24,yes,car,2.5,petrol,7,no,veg,high,high,high,0,high,high,yes,no,medium,medium,medium,1,medium,246,371.91
+196,0,4,24,no,public transport,2.6,EV,6,no,non-veg,medium,high,medium,0,high,high,no,yes,high,high,medium,10,high,244,383.98
+235,6,4,24,yes,car,34.6,diesel,4,no,non-veg,low,high,low,7,medium,low,no,no,high,low,low,1,high,142,486.06
+145,0,14,24,yes,car,22.9,diesel,1,no,non-veg,medium,low,medium,6,high,low,no,no,high,medium,high,4,high,268,369.51
+50,12,14,24,yes,car,11.3,diesel,0,yes,non-veg,medium,medium,high,2,low,medium,yes,no,low,low,low,0,medium,292,299.59
+297,6,7,24,no,cycling,30.7,hybrid,3,yes,non-veg,low,low,medium,0,medium,medium,yes,yes,high,medium,high,10,high,171,490.38
+118,2,2,24,no,walking,12.6,hybrid,3,no,veg,low,low,medium,1,medium,medium,no,no,low,high,low,1,high,117,247.72
+286,10,8,24,yes,public transport,28.9,EV,1,no,non-veg,medium,high,medium,3,medium,low,yes,yes,low,low,high,5,low,199,391.81
+53,7,13,24,no,public transport,18.0,petrol,4,yes,veg,medium,low,medium,6,high,low,yes,no,high,medium,low,2,medium,112,294.38
+65,2,2,24,no,motorbike,41.2,hybrid,7,yes,veg,medium,medium,high,0,high,medium,yes,yes,low,medium,high,3,low,154,408.15
+73,12,15,24,yes,cycling,41.0,EV,7,no,veg,low,high,high,5,low,low,yes,no,high,low,medium,0,low,124,416.22
+129,0,6,24,no,bike,23.9,EV,0,no,veg,low,low,low,1,low,high,no,no,low,medium,high,4,low,251,245.5
+296,12,11,24,no,bike,17.5,petrol,3,no,veg,medium,high,high,4,medium,low,yes,no,high,low,medium,3,low,208,472.81
+51,12,14,24,no,car,18.1,hybrid,0,no,non-veg,medium,high,high,3,low,low,no,no,low,medium,low,7,medium,132,291.13
+290,7,9,24,no,public transport,40.3,EV,3,yes,veg,low,medium,high,6,medium,high,yes,no,medium,medium,high,2,medium,254,471.32
+269,2,5,24,no,public transport,16.4,petrol,4,no,veg,medium,low,medium,5,high,medium,no,no,low,high,low,9,low,240,458.7
+177,1,6,24,no,bike,10.5,diesel,5,no,veg,medium,medium,high,6,high,high,yes,yes,medium,high,high,0,medium,146,318.86
+209,0,5,24,no,car,4.2,hybrid,3,yes,veg,low,medium,low,6,medium,low,no,no,medium,medium,low,9,high,297,377.59
+268,2,13,24,no,public transport,23.3,petrol,5,yes,veg,low,medium,medium,5,high,medium,no,no,medium,low,medium,4,high,222,497.0
+133,1,13,24,yes,car,24.1,none,3,no,veg,low,low,high,4,medium,high,yes,no,low,high,high,0,medium,184,257.74
+201,1,15,24,no,public transport,42.0,EV,7,no,veg,high,high,low,5,low,medium,no,yes,low,medium,medium,10,medium,93,521.77
+189,5,5,24,no,cycling,11.1,diesel,2,yes,veg,high,low,low,1,medium,high,yes,no,low,low,low,4,low,230,308.05
+227,11,13,24,yes,bike,19.0,petrol,4,no,non-veg,high,high,high,7,medium,medium,no,yes,medium,high,high,8,low,203,487.54
+212,0,9,24,yes,car,40.4,petrol,1,no,non-veg,high,low,high,6,high,medium,no,yes,high,low,high,4,low,261,361.86
+173,1,3,24,no,public transport,41.2,none,5,no,veg,medium,medium,low,4,low,medium,no,yes,high,medium,high,1,medium,199,436.95
+82,5,2,24,no,public transport,19.2,petrol,1,no,veg,medium,high,high,6,medium,medium,no,yes,low,medium,medium,1,high,215,234.37
+210,2,4,24,no,motorbike,23.0,hybrid,4,no,veg,medium,low,medium,5,medium,low,yes,no,medium,medium,medium,9,low,261,419.29
+238,3,10,24,no,cycling,15.2,petrol,6,no,non-veg,low,low,medium,4,high,medium,yes,no,high,high,medium,8,low,115,485.67
+228,0,5,24,yes,car,46.6,petrol,1,no,veg,medium,medium,high,4,medium,medium,yes,yes,low,medium,low,4,low,291,250.67
+220,7,11,24,no,motorbike,5.9,petrol,4,no,veg,high,high,medium,0,high,medium,no,no,medium,low,high,10,medium,207,435.79
+150,12,6,24,yes,public transport,46.7,diesel,7,no,non-veg,medium,medium,low,0,high,high,no,no,medium,high,medium,7,low,259,682.87
+61,6,3,24,no,walking,34.2,none,1,no,veg,medium,medium,low,7,low,medium,yes,no,low,high,medium,9,medium,213,250.76
+116,6,5,24,no,car,26.6,petrol,5,no,veg,low,low,medium,0,medium,high,no,no,low,medium,medium,3,low,176,348.36
+114,2,3,24,no,public transport,1.6,petrol,2,no,veg,medium,high,medium,5,high,low,yes,no,low,medium,high,1,medium,235,260.2
+210,9,3,24,no,motorbike,23.8,petrol,1,yes,non-veg,medium,high,high,3,medium,medium,yes,yes,medium,low,high,3,low,257,385.27
+217,9,5,24,no,bike,20.4,diesel,5,no,non-veg,high,medium,high,1,high,high,no,no,low,high,medium,10,medium,245,556.12
+123,2,7,24,no,car,8.1,diesel,3,no,non-veg,medium,high,medium,5,low,medium,yes,no,low,low,medium,3,low,237,315.66
+92,1,8,24,no,walking,32.8,hybrid,4,no,veg,high,medium,high,6,low,medium,no,no,medium,low,high,10,medium,160,375.27
+93,11,11,24,no,car,48.6,diesel,0,yes,veg,medium,medium,low,0,high,low,yes,no,low,medium,medium,8,medium,152,291.72
+78,0,4,24,no,car,28.1,diesel,6,no,non-veg,high,low,low,4,high,medium,no,no,low,low,low,9,medium,299,461.58
+190,6,4,24,no,car,35.7,petrol,7,no,non-veg,medium,medium,high,5,high,low,yes,no,high,low,low,10,medium,261,568.69
+61,6,11,24,no,walking,3.4,none,0,no,veg,medium,medium,low,4,medium,high,yes,yes,low,medium,low,5,low,150,153.66
+144,11,7,24,no,public transport,20.9,petrol,7,no,non-veg,medium,low,low,7,high,medium,no,yes,medium,low,medium,9,low,125,528.3
+95,1,14,24,yes,public transport,5.8,petrol,4,yes,veg,high,medium,medium,6,high,high,no,no,medium,low,high,5,medium,235,279.45
+179,6,13,24,no,car,30.6,EV,7,yes,veg,high,high,medium,4,high,medium,yes,no,medium,low,medium,4,medium,224,480.57
+292,12,4,24,no,motorbike,46.9,diesel,2,no,non-veg,low,medium,high,4,medium,medium,yes,no,medium,low,medium,5,medium,255,579.37
+291,7,14,24,yes,motorbike,33.1,diesel,1,no,veg,low,medium,low,7,medium,medium,no,no,low,high,high,0,medium,251,436.73
+84,0,3,24,yes,public transport,3.8,diesel,2,no,non-veg,high,high,low,2,high,high,yes,no,high,high,high,4,high,139,273.6
+264,8,9,24,yes,walking,17.7,hybrid,0,yes,veg,medium,low,medium,3,medium,high,no,no,medium,medium,medium,5,medium,139,362.32
+130,6,6,24,no,car,27.5,petrol,6,no,veg,medium,medium,medium,1,medium,low,no,no,high,medium,low,7,low,84,422.05
+139,2,2,24,no,public transport,20.2,hybrid,5,yes,non-veg,medium,high,medium,1,medium,medium,yes,yes,medium,low,low,3,medium,276,366.8
+57,7,4,24,no,car,41.7,diesel,6,yes,non-veg,low,medium,medium,0,medium,medium,yes,no,high,low,low,4,low,285,517.3
+142,6,11,24,no,motorbike,40.7,diesel,4,yes,veg,high,medium,high,2,medium,low,no,no,high,low,low,3,medium,277,456.84
+203,10,9,24,no,car,30.6,diesel,4,no,veg,high,low,high,5,low,medium,yes,yes,high,medium,low,6,low,214,454.27
+251,12,5,24,no,car,18.7,petrol,2,no,non-veg,medium,high,low,7,high,high,no,yes,medium,high,medium,9,low,260,535.2
+139,7,15,24,no,bike,12.8,hybrid,5,no,veg,medium,medium,medium,5,medium,medium,yes,no,medium,medium,low,5,high,224,361.02
+211,5,8,24,no,motorbike,5.3,diesel,2,no,non-veg,high,high,medium,1,medium,high,no,yes,high,medium,low,3,medium,138,391.11
+164,8,11,24,no,car,17.7,petrol,1,yes,non-veg,low,medium,high,3,low,medium,yes,no,high,low,low,5,low,88,326.65
+154,4,13,24,no,public transport,20.7,diesel,3,no,veg,high,medium,high,4,low,medium,no,no,high,high,medium,3,low,229,380.36
+184,2,15,24,yes,bike,33.8,none,5,no,veg,low,high,low,6,low,low,yes,no,medium,medium,medium,7,medium,124,320.51
+245,2,15,24,no,car,32.9,diesel,3,no,veg,medium,medium,high,0,high,high,yes,no,high,high,medium,10,high,280,486.84
+107,0,3,24,no,public transport,3.5,none,6,yes,non-veg,high,medium,medium,3,low,high,no,no,low,medium,low,2,medium,266,241.11
+294,11,8,24,no,car,19.8,petrol,1,no,veg,medium,medium,low,1,high,medium,yes,no,medium,high,medium,7,high,159,415.66
+163,7,6,24,yes,bike,9.1,petrol,7,no,veg,medium,high,low,2,low,low,yes,no,low,high,low,1,low,92,281.4
+286,1,6,24,yes,public transport,7.8,petrol,7,no,veg,medium,medium,medium,0,low,low,yes,no,medium,high,low,5,medium,162,304.82
+124,2,7,24,no,car,41.4,diesel,3,no,veg,medium,medium,medium,7,low,low,yes,no,high,medium,high,7,medium,91,385.31
+206,7,14,24,yes,car,2.1,petrol,0,yes,veg,low,low,low,1,low,medium,no,no,low,medium,high,0,medium,243,310.42
+169,7,10,24,no,bike,21.0,petrol,6,no,veg,high,high,medium,5,high,high,no,yes,medium,low,medium,5,low,89,413.27
+213,10,15,24,yes,cycling,8.4,none,3,yes,non-veg,high,low,low,0,high,low,yes,no,medium,high,high,8,medium,95,328.4
+266,3,7,24,no,motorbike,44.0,hybrid,1,no,non-veg,medium,medium,medium,7,medium,high,no,no,low,medium,medium,9,medium,171,439.13
+70,3,13,24,no,public transport,27.9,EV,3,no,non-veg,medium,medium,medium,1,low,medium,no,yes,medium,low,low,9,medium,98,297.86
+298,4,14,24,no,motorbike,11.6,petrol,4,yes,veg,low,medium,low,5,low,medium,no,yes,medium,medium,high,1,medium,183,385.65
+213,5,15,24,no,car,25.1,petrol,2,no,veg,low,medium,medium,6,medium,high,yes,yes,low,low,low,10,medium,213,359.38
+187,4,9,24,yes,bike,36.6,petrol,0,no,non-veg,medium,low,low,5,high,low,no,no,high,medium,medium,0,medium,211,326.81
+150,6,8,24,yes,public transport,47.9,EV,4,yes,veg,high,medium,medium,4,low,high,no,no,high,medium,low,1,low,237,425.05
+250,1,10,24,no,car,11.0,none,4,no,non-veg,medium,high,low,7,high,low,yes,yes,low,medium,medium,4,medium,182,370.88
+201,6,5,24,no,car,44.3,diesel,1,no,non-veg,high,high,medium,7,medium,medium,yes,no,low,low,medium,5,medium,174,429.77
+241,9,3,24,no,car,46.7,petrol,2,no,veg,low,low,low,2,low,high,yes,no,medium,high,medium,0,high,253,453.91
+276,6,8,24,no,bike,45.8,diesel,2,no,non-veg,medium,high,medium,7,medium,high,no,yes,high,high,low,6,low,106,549.41
+226,0,7,24,no,cycling,31.8,petrol,5,no,non-veg,low,medium,high,4,low,medium,yes,no,low,high,medium,10,medium,252,473.76
+148,6,2,24,no,car,31.5,petrol,6,no,veg,medium,high,low,1,high,medium,no,no,low,medium,medium,3,low,292,498.59
+289,4,12,24,no,motorbike,20.2,diesel,0,no,veg,low,medium,medium,6,low,high,yes,no,medium,high,high,8,low,116,410.03
+85,2,10,24,yes,car,37.6,EV,6,no,veg,high,medium,low,3,high,high,no,yes,high,medium,high,5,medium,216,415.61
+259,12,10,24,no,cycling,26.6,petrol,1,yes,veg,low,high,medium,6,low,low,no,yes,medium,low,medium,8,medium,140,441.59
+290,2,13,24,no,car,33.9,petrol,0,no,veg,high,high,low,6,high,high,no,yes,medium,low,low,0,low,114,328.13
+280,3,3,24,no,bike,21.4,none,5,no,veg,medium,medium,medium,7,low,medium,no,no,high,medium,high,3,medium,185,456.22
+145,12,4,24,yes,public transport,36.6,petrol,3,yes,non-veg,high,low,medium,6,high,medium,no,no,medium,low,low,1,high,126,410.18
+201,11,6,24,no,public transport,41.2,petrol,4,no,veg,medium,medium,high,7,high,medium,yes,no,high,high,low,5,high,228,535.33
+200,1,6,24,no,bike,7.3,petrol,0,no,veg,high,medium,medium,4,high,medium,no,no,medium,low,medium,3,low,224,348.66
+239,1,2,24,no,car,41.6,petrol,6,no,non-veg,low,low,medium,3,medium,high,yes,yes,high,medium,high,8,medium,134,565.68
+273,0,9,24,no,bike,27.0,petrol,4,yes,veg,high,low,medium,5,high,medium,no,no,medium,medium,low,2,medium,167,442.39
+86,4,13,24,no,car,42.2,hybrid,1,yes,non-veg,high,high,high,7,medium,high,yes,no,high,medium,low,0,low,174,336.48
+61,3,9,24,no,car,21.6,petrol,6,no,veg,low,low,high,1,low,low,no,no,medium,medium,medium,10,medium,85,331.49
+162,10,5,24,yes,bike,19.0,diesel,3,no,veg,low,medium,low,2,medium,high,no,no,high,low,low,10,medium,200,396.23
+232,9,14,24,no,car,45.8,EV,1,yes,veg,medium,low,high,3,low,high,yes,no,low,high,medium,0,low,242,320.55
+62,1,8,24,yes,car,12.6,diesel,7,no,non-veg,high,medium,medium,1,high,medium,yes,yes,medium,medium,medium,8,high,129,301.48
+72,2,12,24,no,public transport,42.2,hybrid,3,yes,veg,medium,low,high,7,low,medium,no,yes,high,medium,medium,8,high,244,387.85
+266,6,11,24,no,cycling,24.2,hybrid,3,no,non-veg,medium,low,high,3,medium,medium,yes,yes,low,high,low,4,medium,92,365.28
+148,6,4,24,yes,motorbike,25.7,petrol,4,no,veg,low,high,low,7,medium,high,yes,yes,medium,high,low,1,medium,104,347.44
+154,11,7,24,no,car,15.4,hybrid,1,no,veg,low,high,high,4,medium,high,yes,no,low,high,high,8,low,202,359.24
+79,3,15,24,yes,car,28.7,diesel,1,yes,veg,high,low,low,1,medium,low,no,yes,high,medium,high,7,medium,208,299.47
+66,4,11,24,no,cycling,16.3,none,0,no,non-veg,low,medium,low,4,low,high,no,yes,low,medium,low,10,low,128,249.71
+162,4,14,24,no,car,2.0,diesel,6,yes,non-veg,medium,medium,low,0,medium,medium,no,no,high,medium,low,9,high,201,389.21
+111,5,11,24,no,car,13.6,none,7,no,veg,high,high,high,1,low,low,no,no,medium,high,low,9,low,114,320.01
+133,8,13,24,yes,motorbike,0.3,hybrid,1,no,veg,low,high,low,3,high,high,yes,no,low,high,medium,5,low,162,261.08
+161,1,15,24,no,motorbike,48.9,petrol,0,yes,veg,medium,medium,low,0,high,medium,no,no,medium,low,high,6,medium,132,321.39
+266,4,10,24,no,motorbike,48.3,diesel,7,no,veg,low,medium,high,4,high,high,yes,no,low,medium,medium,5,low,259,620.9
+135,11,2,24,no,car,19.8,none,2,no,veg,medium,high,low,4,low,low,yes,no,medium,high,medium,4,medium,261,318.12
+190,2,6,24,no,car,36.4,hybrid,2,yes,non-veg,low,low,low,3,low,low,yes,yes,medium,medium,high,3,medium,155,358.16
+236,3,5,24,yes,cycling,17.3,petrol,7,no,non-veg,high,medium,low,0,low,medium,no,no,low,medium,high,6,high,183,470.5
+68,9,9,24,no,car,33.6,EV,2,yes,veg,medium,high,medium,6,low,low,no,no,high,medium,low,3,medium,126,304.48
+226,5,12,24,yes,public transport,40.3,petrol,5,no,veg,medium,high,medium,5,low,high,yes,no,low,medium,low,9,low,122,443.55
+149,11,13,24,no,public transport,47.3,petrol,1,no,non-veg,medium,medium,low,2,medium,low,no,yes,medium,high,low,9,low,227,426.42
+189,7,2,24,no,motorbike,20.0,diesel,5,yes,non-veg,low,medium,high,3,low,medium,yes,no,medium,medium,high,9,medium,240,460.06
+238,0,10,24,yes,car,39.2,petrol,6,no,veg,high,medium,high,4,medium,low,yes,yes,medium,low,high,8,medium,172,459.94
+282,9,7,24,yes,car,13.3,hybrid,1,no,veg,medium,medium,medium,1,high,low,yes,no,medium,low,medium,4,medium,223,347.74
+196,7,5,24,yes,motorbike,49.5,petrol,0,no,veg,medium,medium,medium,0,medium,high,no,no,medium,low,low,7,low,157,292.31
+125,10,13,24,no,walking,1.3,hybrid,5,no,veg,low,medium,medium,7,medium,low,no,no,high,medium,low,5,low,86,281.08
+58,6,10,24,no,cycling,30.2,petrol,5,no,veg,medium,high,medium,5,medium,medium,yes,no,medium,medium,low,3,low,149,364.4
+248,0,12,24,no,car,33.0,petrol,6,no,veg,low,high,low,2,medium,high,no,no,low,low,medium,2,low,228,515.29
+77,1,6,24,yes,car,34.4,petrol,5,no,non-veg,medium,low,low,1,low,medium,yes,no,medium,medium,low,10,low,115,380.77
+255,2,6,24,yes,cycling,6.0,petrol,3,no,veg,low,medium,high,0,medium,high,no,no,low,high,low,5,medium,293,363.21
+272,0,13,24,no,public transport,46.9,petrol,0,no,veg,high,medium,low,5,medium,low,no,no,low,low,high,0,low,183,368.99
+177,8,6,24,yes,walking,9.1,petrol,2,no,veg,low,medium,medium,3,high,low,yes,yes,medium,medium,low,1,medium,133,280.28
+101,7,2,24,no,car,31.1,diesel,0,no,non-veg,high,low,high,7,high,high,no,no,medium,high,medium,6,medium,226,342.55
+132,1,2,24,no,motorbike,11.1,petrol,3,no,non-veg,high,medium,medium,5,medium,high,no,yes,medium,medium,low,3,low,104,323.24
+299,12,9,24,no,public transport,15.4,diesel,6,no,veg,low,high,medium,3,medium,medium,yes,no,high,high,high,4,medium,146,516.77
+160,8,13,24,no,public transport,27.3,petrol,6,no,veg,medium,medium,medium,7,low,medium,no,no,medium,medium,medium,10,medium,188,510.24
+193,6,9,24,no,bike,20.9,hybrid,1,no,non-veg,low,high,low,7,high,medium,yes,no,medium,high,high,9,medium,260,450.87
+166,8,13,24,yes,car,8.0,none,0,no,veg,medium,high,high,6,medium,low,yes,no,low,high,medium,0,high,282,259.4
+118,5,7,24,yes,motorbike,8.5,diesel,7,no,veg,high,low,medium,0,low,high,yes,yes,medium,medium,high,1,low,127,275.96
+148,5,13,24,yes,car,20.9,petrol,7,yes,veg,medium,low,high,7,low,medium,yes,yes,medium,high,high,3,high,249,390.61
+189,10,12,24,no,bike,37.9,petrol,6,no,veg,medium,high,high,5,low,medium,no,no,medium,high,medium,7,medium,254,578.92
+74,3,14,24,yes,cycling,44.9,none,5,no,veg,low,high,high,7,high,high,no,yes,high,medium,high,9,medium,170,414.11
+229,9,5,24,no,bike,4.2,petrol,6,no,non-veg,medium,low,high,2,low,medium,no,no,medium,low,medium,3,high,249,419.58
+172,9,3,24,no,public transport,19.7,petrol,6,yes,non-veg,low,low,medium,5,medium,low,yes,yes,medium,medium,medium,2,high,81,415.29
+262,12,15,24,no,car,5.0,petrol,6,yes,veg,high,low,medium,0,medium,high,yes,no,medium,high,low,2,medium,213,352.4
+277,12,3,24,no,public transport,0.8,petrol,6,no,non-veg,medium,high,medium,1,medium,high,yes,yes,medium,medium,medium,4,medium,206,412.94
+102,1,10,24,yes,cycling,33.1,petrol,7,no,veg,high,low,medium,1,high,medium,no,no,medium,low,high,2,medium,125,384.74
+200,6,6,24,no,car,30.1,hybrid,7,yes,veg,low,medium,high,5,high,low,no,no,low,low,high,7,medium,273,541.17
+193,4,5,24,no,car,8.2,petrol,2,no,veg,medium,high,low,5,medium,low,no,no,low,medium,low,4,low,185,320.89
+106,10,11,24,yes,bike,11.7,diesel,2,no,non-veg,medium,low,high,3,low,medium,yes,yes,low,low,medium,6,low,288,290.5
+88,5,14,24,yes,car,1.2,petrol,1,yes,veg,low,medium,high,0,medium,medium,no,no,medium,medium,low,10,high,119,216.57
+158,1,2,24,no,public transport,41.7,petrol,6,no,veg,medium,low,high,3,medium,high,no,yes,high,high,medium,7,low,137,486.7
+230,4,8,24,no,walking,48.7,none,7,no,non-veg,high,high,high,2,medium,high,yes,no,medium,medium,low,4,low,157,600.18
+91,9,4,24,no,bike,6.8,petrol,0,no,non-veg,high,low,low,6,medium,high,no,no,low,low,high,7,medium,281,353.88
+235,3,7,24,no,car,11.6,hybrid,3,no,non-veg,medium,medium,low,1,low,medium,yes,no,high,low,low,2,low,112,333.76
+216,8,6,24,no,bike,43.4,diesel,1,no,veg,medium,medium,low,7,medium,high,yes,no,high,low,low,6,low,141,388.91
+191,5,6,24,no,public transport,46.3,petrol,7,no,veg,low,low,low,7,low,medium,yes,no,high,low,high,7,medium,91,565.28
+272,1,12,24,no,car,21.0,none,0,no,veg,high,low,medium,4,high,low,yes,no,medium,medium,medium,6,medium,205,317.18
+171,0,6,24,no,motorbike,2.5,petrol,6,no,veg,low,medium,high,4,medium,low,yes,no,high,medium,low,1,medium,128,295.5
+182,4,2,24,no,motorbike,2.0,hybrid,4,yes,non-veg,high,low,high,0,high,medium,yes,no,low,low,medium,7,medium,167,290.75
+212,8,2,24,no,motorbike,28.7,petrol,6,no,veg,medium,high,medium,7,low,high,yes,no,low,low,low,5,medium,157,504.38
+264,5,4,24,no,car,19.6,hybrid,2,no,veg,medium,high,low,0,medium,low,no,no,low,low,high,9,medium,84,358.88
+270,9,15,24,no,public transport,1.4,petrol,3,yes,non-veg,high,medium,low,4,high,low,no,yes,high,high,medium,2,medium,258,494.05
+284,11,13,24,no,car,29.2,diesel,7,no,veg,low,medium,low,0,low,high,no,no,low,medium,low,3,medium,148,547.0
+124,6,11,24,no,car,0.6,hybrid,7,yes,veg,medium,medium,medium,1,high,low,yes,no,medium,high,medium,6,high,190,262.54
+195,4,5,24,no,walking,39.4,none,5,no,non-veg,medium,high,medium,2,medium,high,yes,yes,medium,high,low,2,medium,239,487.74
+288,9,6,24,no,public transport,15.3,none,3,no,non-veg,low,medium,low,2,medium,medium,yes,yes,medium,medium,high,0,low,256,422.36
+125,5,3,24,no,car,2.0,hybrid,5,no,non-veg,medium,low,medium,7,medium,low,yes,no,high,high,high,5,low,139,328.67
+58,4,9,24,yes,car,29.4,hybrid,3,no,veg,medium,low,low,3,medium,high,no,no,low,low,high,2,medium,125,243.82
+123,10,12,24,no,car,19.9,petrol,2,yes,veg,high,medium,medium,1,medium,low,no,no,medium,medium,medium,10,low,275,370.01
+235,8,12,24,yes,car,48.7,petrol,5,no,non-veg,low,medium,medium,6,medium,medium,no,no,high,low,medium,9,medium,248,621.86
+285,5,15,24,no,car,27.2,petrol,0,yes,veg,high,medium,medium,0,medium,low,no,no,low,high,low,5,high,288,334.06
+194,10,3,24,no,car,13.8,petrol,5,no,veg,low,low,medium,0,medium,low,yes,no,medium,low,medium,9,medium,274,365.33
+279,7,10,24,no,bike,35.5,petrol,1,yes,non-veg,low,high,high,7,low,low,yes,no,high,high,medium,2,low,92,449.05
+56,1,3,24,no,public transport,13.6,diesel,0,no,veg,low,low,low,6,low,low,no,no,high,low,medium,5,medium,187,275.66
+223,11,14,24,no,motorbike,45.2,petrol,1,no,non-veg,low,low,medium,3,low,low,yes,yes,high,high,high,10,low,191,471.43
+190,12,10,24,no,public transport,18.7,EV,6,no,veg,low,medium,high,3,medium,high,yes,no,medium,medium,low,3,medium,179,373.42
+217,8,8,24,no,car,27.5,petrol,3,no,veg,high,low,medium,0,high,medium,yes,yes,medium,medium,low,3,medium,225,389.06
+219,4,9,24,no,cycling,2.5,petrol,0,no,veg,medium,medium,high,0,high,medium,yes,no,low,medium,low,9,low,294,297.33
+186,6,12,24,yes,public transport,21.3,diesel,3,yes,non-veg,low,medium,medium,6,low,medium,yes,no,low,medium,low,9,high,192,384.09
+227,9,3,24,yes,public transport,41.6,hybrid,6,yes,veg,low,medium,medium,7,high,high,no,yes,low,medium,low,10,low,176,564.55
+76,12,8,24,no,public transport,40.3,EV,4,no,veg,high,medium,low,1,medium,high,no,no,medium,high,medium,1,high,130,385.21
+171,0,13,24,no,cycling,11.2,diesel,7,yes,non-veg,high,low,medium,6,high,high,yes,no,high,low,medium,3,low,197,398.09
+243,9,7,24,yes,motorbike,11.3,petrol,3,yes,non-veg,low,low,low,3,high,high,yes,no,medium,high,low,10,low,115,413.65
